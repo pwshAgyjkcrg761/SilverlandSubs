@@ -1,946 +1,1124 @@
 ﻿1
-00:01:42,119 --> 00:01:49,960
-Whoa, whoa, whoa. Brother, my stomach is growling. We haven't eaten a decent thing since the day before yesterday, really.
+00:01:42,119 --> 00:01:46,203
+Seriously, seriously, seriously! 
+Boss, my stomach is growling.
 
 2
-00:01:51,084 --> 00:01:53,060
-Brother, what's wrong?
+00:01:46,227 --> 00:01:48,897
+We haven't eaten a decent thing 
+since the day before yesterday.
 
 3
-00:01:53,824 --> 00:01:54,840
-Oh, meat!
+00:01:48,922 --> 00:01:50,014
+Give me a break!
 
 4
-00:01:55,980 --> 00:02:00,140
-I wonder why there's meat in a place like this... What a blessing...
+00:01:51,084 --> 00:01:53,060
+Boss, what's wrong?
 
 5
-00:02:00,559 --> 00:02:03,960
-Stop it, Brother! What are you doing? Let me eat...
+00:01:53,824 --> 00:01:55,043
+Oh, meat!
 
 6
-00:02:09,720 --> 00:02:11,380
-It's Mokku! Perfect timing!
+00:01:55,980 --> 00:02:00,491
+I wonder why there's meat in a 
+place like this... What a blessing...
 
 7
-00:02:11,600 --> 00:02:13,240
-There he is, there he is!
+00:02:00,559 --> 00:02:03,960
+Stop it, boss! What are 
+you doing? Let me eat...
 
 8
-00:02:14,340 --> 00:02:15,540
-Good morning, Mokku.
+00:02:09,720 --> 00:02:11,512
+It's Mokku! Perfect timing!
 
 9
-00:02:17,400 --> 00:02:19,260
-Oh, it's just Kenken and Hanaguro.
+00:02:11,600 --> 00:02:12,474
+There he is, there he is!
 
 10
-00:02:20,440 --> 00:02:25,040
-Hehehe... Listen, Mokku, we have a little favor to ask.
+00:02:14,340 --> 00:02:15,930
+Good morning, Mokku.
 
 11
-00:02:25,575 --> 00:02:30,460
-A favor? What kind? If you're trying to steal my lunch again, forget it!
+00:02:17,400 --> 00:02:19,408
+Oh, it's just Kenken and Hanaguro.
 
 12
-00:02:30,654 --> 00:02:35,160
-Hmph! We'd never do anything so crude! We already have food to eat!
+00:02:22,354 --> 00:02:25,165
+Listen, Mokku, we have 
+a little favor to ask.
 
 13
-00:02:35,240 --> 00:02:38,360
-Look over there! There's some delicious-looking meat!
+00:02:25,575 --> 00:02:26,985
+A favor? What kind?
 
 14
+00:02:27,767 --> 00:02:30,460
+If you're trying to steal 
+my lunch again, forget it!
+
+15
+00:02:31,716 --> 00:02:35,160
+We'd never do anything so crude! 
+We already have food to eat!
+
+16
+00:02:35,240 --> 00:02:38,360
+Look over there! There's 
+some delicious-looking meat!
+
+17
 00:02:38,400 --> 00:02:40,380
 We want you to go pick it up for us!
 
-15
+18
 00:02:40,519 --> 00:02:43,260
 What? Then why don't you go get it?
 
-16
-00:02:43,420 --> 00:02:45,820
-Yeah. Why don't you just pick it up yourself?
-
-17
-00:02:46,470 --> 00:02:50,100
-Well, I tried to pick it up myself just now, but we can't!
-
-18
-00:02:50,464 --> 00:02:55,360
-You see, when we tried to get it, a snake—which we hate—was hiding in the grass!
-
 19
-00:02:55,640 --> 00:02:57,920
-Right, Hanaguro? Isn't that right?
+00:02:43,420 --> 00:02:45,937
+Yeah. Why don't you 
+just pick it up yourself?
 
 20
-00:02:58,020 --> 00:03:03,140
-Whoa, wait, wait, wait! It's all I can do just to run away. Why is that?
+00:02:46,470 --> 00:02:50,232
+Well, we tried to pick it up 
+ourselves just now, but we can't!
 
 21
-00:03:03,304 --> 00:03:07,020
-Hey, Mokku, you're brave, and you're not scared of snakes at all, right?
+00:02:50,464 --> 00:02:52,809
+You see, when we tried to get it...
 
 22
-00:03:07,404 --> 00:03:10,160
-Go fetch it for me. I'll reward you handsomely.
+00:02:52,833 --> 00:02:55,453
+...a snake—which we 
+hate—was hiding in the grass!
 
 23
+00:02:55,639 --> 00:02:57,927
+Right, Hanaguro? Isn't that right?
+
+24
+00:02:58,020 --> 00:02:59,251
+W-W-Wait!
+
+25
+00:02:59,580 --> 00:03:03,179
+Honestly, we're having enough trouble 
+just running away—I wonder why!
+
+26
+00:03:03,304 --> 00:03:07,098
+Hey, Mokku, you're brave, and you're 
+not scared of snakes at all, right?
+
+27
+00:03:07,404 --> 00:03:10,261
+Go fetch it for me. I'll 
+reward you handsomely.
+
+28
 00:03:10,520 --> 00:03:12,420
 Is that so? All right, I'll get it for you.
 
-24
+29
 00:03:19,350 --> 00:03:20,980
 There aren't any snakes anywhere!
 
-25
-00:03:21,200 --> 00:03:22,300
-Wait, wait, wait! There's a dog!
-
-26
-00:03:24,430 --> 00:03:29,200
-Aaaah!
-
-27
-00:03:32,660 --> 00:03:45,080
-Thanks for your trouble, Mokku. / You tricked me!
-
-28
-00:03:46,380 --> 00:03:47,380
-You crook!
-
-29
-00:03:53,360 --> 00:03:57,360
-Do try to stay alive. And I'll be taking this, too.
-
 30
+00:03:21,200 --> 00:03:22,300
+W-W-Wait! There's a dog!
+
+31
+00:03:32,660 --> 00:03:34,262
+Thanks for your trouble, Mokku.
+
+32
+00:03:34,715 --> 00:03:36,392
+You tricked me!
+
+33
+00:03:38,020 --> 00:03:39,960
+You're the best, Boss!
+
+34
+00:03:40,060 --> 00:03:43,440
+So that means we can sit 
+back and enjoy this breakfast!
+
+35
+00:03:45,731 --> 00:03:47,380
+
+
+36
+00:03:53,367 --> 00:03:56,149
+Have fun living a long life! And 
+while we're at it, we'll just...
+
+37
+00:03:56,204 --> 00:03:58,805
+...help ourselves to this, 
+too! I wonder why!
+
+38
 00:04:01,730 --> 00:04:04,600
 Hey, wait! Get this trap off me!
 
-31
-00:04:19,000 --> 00:04:26,880
-Splendid weather for fox hunting, eh? / Indeed it is, Lord Dominici. It is all thanks to your lordship's good grace.
+39
+00:04:19,000 --> 00:04:21,984
+Carlo, splendid weather 
+for fox hunting, eh?
 
-32
+40
+00:04:22,008 --> 00:04:26,880
+Indeed it is, Lord Dominici. It is all
+thanks to your lordship's good grace.
+
+41
 00:04:28,325 --> 00:04:30,380
 Indeed it is. Forward!
 
-33
-00:04:50,740 --> 00:04:51,740
-(Barking)
-
-34
+42
 00:04:52,270 --> 00:04:53,580
 I said get away!
 
-35
+43
 00:04:54,440 --> 00:04:55,440
 Go away!
 
-36
+44
 00:04:55,760 --> 00:04:56,980
 Help me!
 
-37
+45
 00:04:59,490 --> 00:05:00,800
 Hm? That's no fox!
 
-38
+46
 00:05:01,085 --> 00:05:03,340
-Who was insolent enough to set up a puppet?!
+Who was insolent enough 
+to set up a puppet?!
 
-39
-00:05:03,775 --> 00:05:06,040
+47
+00:05:03,775 --> 00:05:06,196
 Please! Take this trap off me!
 
-40
+48
 00:05:06,360 --> 00:05:08,740
 You can speak?
 
-41
-00:05:09,200 --> 00:05:12,980
-My name is Mokku. A wicked fox tricked me, and that's how I ended up like this.
+49
+00:05:09,200 --> 00:05:13,144
+My name is Mokku. A wicked fox tricked 
+me, and that's how I ended up like this.
 
-42
-00:05:13,500 --> 00:05:15,580
+50
+00:05:13,500 --> 00:05:15,751
 What? Tricked by a fox?
 
-43
+51
 00:05:16,080 --> 00:05:18,320
 You say the strangest things.
 
-44
-00:05:19,140 --> 00:05:20,760
+52
+00:05:19,140 --> 00:05:20,884
 Don't just stand there, help me!
 
-45
+53
 00:05:21,200 --> 00:05:22,520
 Hurry! Please!
 
-46
-00:05:23,740 --> 00:05:24,980
-Hmm...
-
-47
+54
 00:05:25,445 --> 00:05:27,300
 Hey, do something!
 
-48
-00:05:27,635 --> 00:05:31,780
-Hmm, you're an amusing fellow.
+55
+00:05:30,236 --> 00:05:31,780
+You're an amusing fellow.
 
-49
+56
 00:05:32,165 --> 00:05:34,180
 How about it? Will you become my child?
 
-50
-00:05:34,720 --> 00:05:34,940
-Huh?
-
-51
-00:05:35,220 --> 00:05:35,420
-Huh?
-
-52
+57
 00:05:36,130 --> 00:05:37,130
-Lord Tomenis!
+Lord Dominici!
 
-53
+58
 00:05:37,300 --> 00:05:38,720
 Silence! Shut up!
 
-54
-00:05:42,470 --> 00:05:56,080
-I am Lord Dominis. I have been troubled by having no heir. My Lord, that's a puppet! Silence! You shut up! How about it? If you agree to become my child, I'll take off the trap.
+59
+00:05:42,469 --> 00:05:44,435
+I am Lord Dominici.
 
-55
+60
+00:05:44,459 --> 00:05:46,513
+I have been troubled by having no heir.
+
+61
+00:05:46,537 --> 00:05:48,795
+My Lord, that's a puppet!
+
+62
+00:05:48,819 --> 00:05:50,638
+Silence! You shut up!
+
+63
+00:05:51,201 --> 00:05:56,080
+How about it? If you agree to 
+become my child, I'll take off the trap.
+
+64
 00:05:56,081 --> 00:05:58,600
 But I already have a grandpa.
 
-56
-00:05:58,860 --> 00:06:06,040
-What, a grandpa? No matter, I only need to meet your owner. Just get this trap off me!
+65
+00:05:58,860 --> 00:06:04,334
+What, a grandpa? No matter, I 
+only need to meet your owner.
 
-57
-00:06:06,680 --> 00:06:09,400
+66
+00:06:04,358 --> 00:06:06,040
+Just get this trap off me!
+
+67
+00:06:06,445 --> 00:06:09,259
 All right. Carlo, take off the trap.
 
-58
-00:06:10,420 --> 00:06:17,900
-Wh-What did you say? Hand Mokku over to you?
+68
+00:06:14,505 --> 00:06:17,900
+Wh-What did you say? 
+Hand Mokku over to you?
 
-59
+69
 00:06:18,085 --> 00:06:20,820
 I'll give you as much money as you desire.
 
-60
-00:06:21,180 --> 00:06:28,220
-You must be joking! Even if it is an order from our lord, this... this is the one thing I cannot grant!
+70
+00:06:21,180 --> 00:06:25,225
+You must be joking! Even if it
+is an order from our lord, this...
 
-61
-00:06:28,320 --> 00:06:29,320
+71
+00:06:25,250 --> 00:06:28,220
+...this is the one thing I cannot grant!
+
+72
+00:06:28,320 --> 00:06:28,960
 What did you say?
 
-62
-00:06:29,590 --> 00:06:37,100
-Mokku is my precious child, with a heart just like a human's. Just because I'm poor doesn't mean I would sell him for money.
+73
+00:06:29,590 --> 00:06:33,377
+Mokku is my precious child, 
+with a heart just like a human's.
 
-63
-00:06:37,500 --> 00:06:43,680
-Stubborn old fool. That's why I'm offering to make him my heir and raise him with care!
+74
+00:06:33,737 --> 00:06:37,100
+Just because I'm poor doesn't 
+mean I would sell him for money.
 
-64
+75
+00:06:37,500 --> 00:06:39,245
+Stubborn old fool.
+
+76
+00:06:39,269 --> 00:06:43,680
+That's why I'm offering to make him 
+my heir and raise him with care!
+
+77
 00:06:45,540 --> 00:06:48,040
 Say what you will, this child is mine.
 
-65
-00:06:48,685 --> 00:06:53,440
-Hmm, is that so? If you refuse to hand him over, I have other ways.
+78
+00:06:49,325 --> 00:06:53,440
+Is that so? If you refuse to hand 
+him over, I have other ways.
 
-66
-00:06:54,365 --> 00:06:57,520
-That's enough for today. But I'm not giving up.
+79
+00:06:54,365 --> 00:06:57,582
+That's enough for today. 
+But I'm not giving up.
 
-67
-00:06:58,520 --> 00:07:00,400
-We're leaving. Hmph.
+80
+00:06:58,520 --> 00:06:59,345
+We're leaving.
 
-68
-00:07:04,860 --> 00:07:09,380
-Old man! You know what happens if you cross the Lord!
+81
+00:07:04,867 --> 00:07:09,403
+Old man! You know what 
+happens if you cross the Lord!
 
-69
+82
 00:07:10,260 --> 00:07:12,780
-Shut up! Get out! Get out of here right now!
+Shut up! Get out! 
+Get out of here right now!
 
-70
-00:07:12,800 --> 00:07:15,780
-Well, well... Crossing someone so terrifying! That's the Lord you're dealing with!
+83
+00:07:12,800 --> 00:07:15,959
+N-N-No! You have no idea who 
+you're messing with! That's our lord!
 
-71
+84
 00:07:18,310 --> 00:07:19,320
 Grandpa...
 
-72
-00:07:22,170 --> 00:07:26,540
-To Grandpa... you are my... my very life...
+85
+00:07:22,170 --> 00:07:23,296
+Grandpa...
 
-73
-00:07:37,060 --> 00:07:38,060
-(Laughs)
+86
+00:07:23,320 --> 00:07:26,540
+you are my... my very life...
 
-74
-00:07:41,540 --> 00:07:43,760
+87
+00:07:41,540 --> 00:07:42,564
 How cruel...
 
-75
+88
 00:07:44,800 --> 00:07:48,480
 There's no way I can pay taxes this high...
 
-76
-00:07:49,825 --> 00:07:51,680
+89
+00:07:49,825 --> 00:07:50,859
 Grandpa...
 
-77
+90
 00:07:52,725 --> 00:07:57,480
-They said if I can't pay by tomorrow morning, they'll take you instead...
+They said if I can't pay by tomorrow 
+morning, they'll take you instead...
 
-78
+91
 00:07:57,815 --> 00:07:59,360
 What? They can't do that!
 
-79
+92
 00:08:00,920 --> 00:08:07,540
-There's no way I have this kind of money. But I can't bear to let you go, either.
+There's no way I have this kind of money. 
+But I can't bear to let you go, either.
 
-80
+93
 00:08:10,610 --> 00:08:13,520
-I'm sorry, Grandpa. It's all because of me...
+I'm sorry, Grandpa. 
+It's all because of me...
 
-81
+94
 00:08:14,850 --> 00:08:17,100
 What are you saying? It's not your fault.
 
-82
+95
 00:08:18,560 --> 00:08:22,000
-Come now, don't worry. Go on, get some sleep.
+Come now, don't worry. 
+Go on, get some sleep.
 
-83
+96
 00:08:22,700 --> 00:08:23,700
 Good night.
 
-84
+97
 00:09:02,740 --> 00:09:05,240
 Ah, I slept well. Mokku, wake up.
 
-85
+98
 00:09:06,469 --> 00:09:09,160
 Hm? Mo- Mokku?
 
-86
+99
 00:09:15,909 --> 00:09:18,620
-Grandpa, I stayed up and thought about it.
+<i>Grandpa, I stayed up and thought about it.</i>
 
-87
+100
 00:09:19,675 --> 00:09:24,120
-If I become the Lord's child, you won't have to worry about money anymore.
+If I become the lord's child, you won't 
+have to worry about money anymore.
 
-88
+101
 00:09:24,525 --> 00:09:28,860
-I'm going to be the Lord's son. I promise I'll be good.
+"I'm going to be the Lord's 
+son. I promise I'll be good."
 
-89
-00:09:29,109 --> 00:09:37,741
-"Take care, Grandpa..." Mokku... Mokku, what have you done, you foolish boy... Mokku!
+102
+00:09:29,109 --> 00:09:30,627
+"Take care, Grandpa..."
 
-90
-00:09:45,810 --> 00:09:47,980
+103
+00:09:31,072 --> 00:09:32,205
+Mokku...
+
+104
+00:09:33,158 --> 00:09:37,741
+Mokku, what have you done, 
+you foolish boy... Mokku!
+
+105
+00:09:46,278 --> 00:09:47,980
 All right, looking splendid.
 
-91
+106
 00:09:48,505 --> 00:09:49,320
 Listen closely, Mokku.
 
-92
+107
 00:09:49,455 --> 00:09:51,960
 From today on, you are my heir.
 
-93
+108
 00:09:52,120 --> 00:09:54,140
 You're not some woodcarver's brat anymore.
 
-94
+109
 00:09:54,980 --> 00:09:55,240
 Yeah.
 
-95
+110
 00:09:55,750 --> 00:09:57,120
 Not "yeah." It's "Yes, sir."
 
-96
-00:09:58,009 --> 00:10:03,880
-Mokku, I'm going to educate you thoroughly from here on out, so forget everything about your past.
+111
+00:09:58,009 --> 00:10:01,431
+Mokku, I'm going to educate you
+thoroughly from here on out...
 
-97
-00:10:04,040 --> 00:10:10,180
-In return, you'll be living in luxury and doing whatever you please. Got it? Understand? "Yes, sir!"
+112
+00:10:01,455 --> 00:10:03,880
+...so forget everything about your past.
 
-98
-00:10:10,340 --> 00:10:15,280
-Hahaha, that's better. Now, time to present my new heir!
+113
+00:10:04,040 --> 00:10:08,233
+In return, from now on I'll let 
+you do whatever you please!
 
-99
+114
+00:10:08,274 --> 00:10:08,656
+Yeah.
+
+115
+00:10:08,938 --> 00:10:09,375
+No.
+
+116
+00:10:09,844 --> 00:10:10,265
+Yes, sir!
+
+117
+00:10:11,863 --> 00:10:15,280
+That's better. Now, time 
+to present my new heir!
+
+118
 00:10:22,040 --> 00:10:23,040
 Mokku...
 
-100
-00:10:28,200 --> 00:10:32,540
+119
+00:10:28,200 --> 00:10:32,118
 Cheers to the Lord and his new heir!
 
-101
-00:10:57,880 --> 00:11:00,520
-[[NO AUDIO]]
+120
+00:10:32,351 --> 00:10:34,351
+Banzai!
 
-102
+121
 00:11:01,734 --> 00:11:04,160
 Make way for the Lord!
 
-103
-00:11:06,640 --> 00:11:07,640
-[[NO AUDIO]]
-
-104
+122
 00:11:11,019 --> 00:11:13,280
 Hear ye, everyone! Listen well!
 
-105
+123
 00:11:13,780 --> 00:11:16,040
 Mokku here is my heir!
 
-106
+124
 00:11:16,270 --> 00:11:18,240
 Bear that in mind from now on!
 
-107
+125
 00:11:18,480 --> 00:11:20,420
 What? Isn't that Mokku?
 
-108
+126
 00:11:20,939 --> 00:11:22,360
 Why Mokku, of all people?
 
-109
+127
 00:11:22,824 --> 00:11:24,840
 The old man probably pitched him to them.
 
-110
-00:11:25,380 --> 00:11:28,820
+128
+00:11:25,380 --> 00:11:27,601
 Yes, be that as it may...
 
-111
-00:11:31,619 --> 00:11:35,940
-(Owada) Ah, Mokku! It's you, Mokku! What's with that getup, Mokku?
+129
+00:11:31,619 --> 00:11:35,330
+Ah, Mokku! It's you, Mokku! 
+What's with that getup, Mokku?
 
-112
-00:11:36,449 --> 00:11:38,580
-(Owada) Stop putting on airs and come play with me!
+130
+00:11:36,448 --> 00:11:38,579
+Stop putting on airs and come play with us!
 
-113
-00:11:38,820 --> 00:11:39,000
-(Owada) Hey!
-
-114
+131
 00:11:39,001 --> 00:11:39,820
-(Owada) Come on, hurry up!
+Come on, hurry up!
 
-115
-00:11:39,821 --> 00:11:40,080
-(Owada) Mokku!
+132
+00:11:40,209 --> 00:11:41,796
+Hey!
 
-116
-00:11:40,280 --> 00:11:41,000
-(Owada) Hey!
+133
+00:11:48,188 --> 00:11:49,229
+Mokku!
 
-117
-00:11:41,040 --> 00:11:48,940
-(Owada) Mokku!
+134
+00:11:51,428 --> 00:11:52,999
+Ah, Grandpa!
 
-118
-00:11:49,520 --> 00:11:51,900
-(Owada) Mokku!
+135
+00:11:53,540 --> 00:11:54,540
+Mokku!
 
-119
-00:11:51,999 --> 00:11:52,999
-(Owada) Ah, Grandpa!
-
-120
-00:11:53,220 --> 00:11:54,220
-(Owada) Mokku!
-
-121
+136
 00:11:55,340 --> 00:11:56,340
 Mokku!
 
-122
+137
 00:12:00,295 --> 00:12:01,295
 Mokku!
 
-123
-00:12:16,100 --> 00:12:16,680
+138
+00:12:16,100 --> 00:12:16,836
 Mokku!
 
-124
+139
 00:12:17,039 --> 00:12:18,820
 How dare you be so insolent to Lord Mokku!
 
-125
-00:12:32,840 --> 00:12:40,840
-Mok...
+140
+00:12:28,227 --> 00:12:29,498
+Mokku...
 
-126
+141
 00:12:44,669 --> 00:12:45,900
 Lord Mokku...
 
-127
+142
 00:12:46,149 --> 00:12:48,380
 I don't like the way you made this soup!
 
-128
+143
 00:12:49,625 --> 00:12:50,625
 I'm riding the horse!
 
-129
+144
 00:12:51,305 --> 00:12:52,305
 Y-Yes, sir!
 
-130
-00:12:52,800 --> 00:12:53,800
-(Children crying)
+145
+00:12:59,047 --> 00:13:01,906
+Hyah! Faster! Go, go!
 
-131
-00:13:04,560 --> 00:13:09,440
-(Children crying)
+146
+00:13:05,489 --> 00:13:07,572
 
-132
-00:13:12,720 --> 00:13:14,120
-(Children crying)
 
-133
-00:13:24,420 --> 00:13:25,420
-(Whinnying)
+147
+00:13:17,172 --> 00:13:18,789
 
-134
+
+148
 00:13:30,059 --> 00:13:32,180
 Lord Mokku, please have mercy!
 
-135
-00:13:32,640 --> 00:13:33,640
-(Whinnying)
-
-136
-00:13:34,540 --> 00:13:35,540
-(Laughter)
-
-137
-00:13:35,960 --> 00:13:40,340
-(laughter)
-
-138
+149
 00:13:41,170 --> 00:13:44,020
 Mokku seems completely at home here.
 
-139
-00:13:44,544 --> 00:13:45,620
+150
+00:13:44,286 --> 00:13:45,620
 He really seems to be having fun.
 
-140
-00:13:48,300 --> 00:13:49,300
-(chirping)
-
-141
+151
 00:13:49,420 --> 00:13:51,380
-Sounds like you've caught a cold.
+Sounds like I've caught a cold.
 
-142
-00:14:00,400 --> 00:14:01,400
-[(MUSIC)]
+152
+00:14:02,734 --> 00:14:04,478
+What a sloppy way to sleep!
 
-143
-00:14:02,109 --> 00:14:04,080
-Tch! What a sloppy way to sleep!
+153
+00:14:06,005 --> 00:14:09,579
+Hey, Mokku! Wake up! 
+Wake up! Wake up, I say!
 
-144
-00:14:06,005 --> 00:14:09,400
-Hey, Mokku! Wake up! Wake up! Wake up, I say!
-
-145
-00:14:10,020 --> 00:14:11,020
-[(MUSIC)]
-
-146
+154
 00:14:14,200 --> 00:14:16,980
 Ow-ow-ow-ow! Hey, Mokku!
 
-147
-00:14:17,560 --> 00:14:20,520
-You seem awfully thrilled to be the lord's son!
-
-148
-00:14:21,055 --> 00:14:24,560
-Is that all? I'm sleepy. Leave me alone!
-
-149
-00:14:24,740 --> 00:14:27,480
-I'm asking you if being the lord's son is really that great!
-
-150
-00:14:27,960 --> 00:14:29,060
-Of course it is.
-
-151
-00:14:30,305 --> 00:14:33,060
-I'm important now. I can do whatever I want.
-
-152
-00:14:33,580 --> 00:14:39,440
-Is that so? Then you haven't given a single thought to how sad Grandfather must be now that you're gone.
-
-153
-00:14:40,039 --> 00:14:41,320
-Oh, Grandpa.
-
-154
-00:14:42,189 --> 00:14:44,900
-But Grandpa got plenty of money, didn't he?
-
 155
-00:14:45,469 --> 00:14:50,840
-Idiot! It's not about money! You don't understand human feelings at all, do you?!
+00:14:17,560 --> 00:14:20,691
+You seem awfully thrilled 
+to be the lord's son!
 
 156
+00:14:21,055 --> 00:14:23,528
+Is that all? I'm sleepy. Leave me alone!
+
+157
+00:14:23,552 --> 00:14:24,541
+Mokku!
+
+158
+00:14:24,740 --> 00:14:27,480
+I'm asking you if being the 
+lord's son is really that great!
+
+159
+00:14:27,960 --> 00:14:29,216
+Of course it is.
+
+160
+00:14:30,305 --> 00:14:33,286
+I'm important now. I 
+can do whatever I want.
+
+161
+00:14:33,580 --> 00:14:35,961
+Is that so? Then you haven't 
+given a single thought...
+
+162
+00:14:35,985 --> 00:14:39,643
+...to how sad Grandfather 
+must be now that you're gone.
+
+163
+00:14:40,039 --> 00:14:41,523
+Oh, Grandpa.
+
+164
+00:14:42,189 --> 00:14:45,142
+But Grandpa got plenty of money, didn't he?
+
+165
+00:14:45,469 --> 00:14:50,840
+Idiot! It's not about money! You don't
+understand human feelings at all, do you?!
+
+166
 00:14:50,990 --> 00:14:51,990
 Shut up!
 
-157
-00:14:52,869 --> 00:14:56,900
-Now then, what game should I play tomorrow...?
+167
+00:14:52,869 --> 00:14:56,329
+Now then, what game 
+should I play tomorrow...?
 
-158
+168
 00:15:00,289 --> 00:15:01,900
 That Mokku...
 
-159
-00:15:08,129 --> 00:15:09,900
-(slowly growing...)
+169
+00:15:11,085 --> 00:15:13,984
+So Grandfather's finally taken to his bed.
 
-160
-00:15:11,085 --> 00:15:18,640
-So Grandfather's finally taken to his bed... The shock of me leaving must have done it. I wonder why.
+170
+00:15:14,102 --> 00:15:18,358
+The shock of Mokku leaving 
+must have done it. I wonder why.
 
-161
+171
 00:15:32,199 --> 00:15:33,920
 Hey, slow down!
 
-162
-00:15:33,921 --> 00:15:42,840
-Watch out, you could've hit Grandpa's house!
+172
+00:15:41,561 --> 00:15:42,840
+That's dangerous!
 
-163
-00:15:42,915 --> 00:15:46,080
-Just because he became Lord Yoshi's son, he thinks he can be so reckless! Really!
+173
+00:15:42,930 --> 00:15:45,712
+Just because he became the Lord's son,
+he thinks he can be so reckless! Really!
 
-164
+174
 00:15:46,949 --> 00:15:48,920
-If Mokku hears you, you'll be in big trouble!
+If Mokku hears you,
+you'll be in big trouble!
 
-165
+175
 00:15:55,180 --> 00:15:56,180
 Mokku!
 
-166
-00:16:00,709 --> 00:16:07,220
-It's Grandpa's house... Mokku—no, Master Mokku, Grandpa has fallen ill.
+176
+00:16:00,709 --> 00:16:02,259
+It's Grandpa's house...
 
-167
+177
+00:16:02,283 --> 00:16:07,220
+Mokku—no, Lord Mokku, 
+Grandpa has fallen ill.
+
+178
 00:16:08,680 --> 00:16:11,240
 Please, Mokku, go see him.
 
-168
-00:16:14,949 --> 00:16:19,500
-Grandpa... Mokku...
+179
+00:16:14,949 --> 00:16:15,923
+Grandpa...
 
-169
+180
+00:16:16,665 --> 00:16:18,078
+Mokku...
+
+181
 00:16:27,459 --> 00:16:30,260
-Mokku, you are of high status now.
+<i>Mokku, you are of high status now.</i>
 
-170
+182
 00:16:30,609 --> 00:16:33,000
-Don't bother with such lowly peasants.
+<i>Don't bother with such lowly peasants.</i>
 
-171
-00:16:48,695 --> 00:16:52,320
+183
+00:16:48,695 --> 00:16:50,563
 I have returned.
+
+184
+00:16:50,751 --> 00:16:52,320
 Back already?
 
-172
+185
 00:16:54,759 --> 00:16:56,680
 How is your cold, Father?
 
-173
-00:16:57,275 --> 00:17:04,599
-I can't stop shivering. I just want someone to lie beside me and warm me up.
+186
+00:16:57,275 --> 00:17:02,391
+I can't stop shivering. I just want 
+someone to lie beside me and warm me up.
+
+187
+00:17:02,415 --> 00:17:04,599
 I can do that for you!
 
-174
+188
 00:17:05,444 --> 00:17:08,280
 Oh, you'll warm me?
 
-175
-00:17:10,649 --> 00:17:12,119
+189
+00:17:10,649 --> 00:17:12,251
 Is this all right, Father?
 
-176
+190
 00:17:15,899 --> 00:17:19,000
-If it'll cure your cold, I'll warm you anytime.
+If it'll cure your cold, 
+I'll warm you anytime.
 
-177
-00:17:20,324 --> 00:17:23,440
+191
+00:17:20,324 --> 00:17:23,502
 What is this? Your body isn't warm at all!
 
-178
+192
 00:17:23,540 --> 00:17:24,680
 B-But I'm...
 
-179
-00:17:26,680 --> 00:17:32,320
-Get away from me! Your body is like a cold block of charcoal! Get out of my sight at once!
+193
+00:17:26,484 --> 00:17:27,813
+Get away from me!
 
-180
+194
+00:17:27,837 --> 00:17:32,320
+Your body is like a cold block of 
+charcoal! Get out of my sight at once!
+
+195
 00:17:32,940 --> 00:17:35,380
 Get out! Get the hell out of here!
 
-181
-00:17:47,669 --> 00:17:50,800
-Mokku... What makes you so sad?
+196
+00:17:47,669 --> 00:17:48,555
+Mokku...
 
-182
+197
+00:17:49,095 --> 00:17:50,800
+What makes you so sad?
+
+198
 00:17:52,034 --> 00:17:53,200
 The Oak Tree Fairy?
 
-183
+199
 00:17:53,934 --> 00:17:57,020
-Is the Lord being angry with you really that painful?
+Is the lord being angry with 
+you really that painful?
 
-184
-00:17:57,440 --> 00:18:04,480
-That's not it! He made me his child knowing full well I was a wooden puppet, and now he's angry about it!
+200
+00:17:57,440 --> 00:17:58,399
+That's not it!
 
-185
-00:18:05,239 --> 00:18:09,200
-This is your punishment for acting so conceited before you have even become human.
+201
+00:17:58,423 --> 00:18:02,219
+He made me his child knowing 
+full well I was a wooden puppet...
 
-186
+202
+00:18:02,908 --> 00:18:04,480
+...and now he's angry about it!
+
+203
+00:18:05,239 --> 00:18:07,110
+This is your punishment 
+for acting so conceited...
+
+204
+00:18:07,134 --> 00:18:09,200
+...before you have even become human.
+
+205
 00:18:10,195 --> 00:18:11,195
 Conceited?
 
-187
-00:18:12,229 --> 00:18:16,800
-Yes. Before you knew it, you completely forgot about your grandfather.
+206
+00:18:12,229 --> 00:18:13,009
+Yes.
 
-188
-00:18:17,479 --> 00:18:20,220
+207
+00:18:13,493 --> 00:18:16,800
+Before you knew it, you completely 
+forgot about your grandfather.
+
+208
+00:18:17,479 --> 00:18:20,462
 Because I became the Lord's child!
 
-189
+209
 00:18:21,519 --> 00:18:24,780
-Your parents were furious that you aren't human, weren't they?
+The lord got angry and said you
+aren't even human, didn't he?
 
-190
+210
 00:18:25,499 --> 00:18:28,740
-Father is just sick. He'll be in a better mood soon.
+Father is just sick. He'll 
+be in a better mood soon.
 
-191
+211
 00:18:29,814 --> 00:18:33,680
-Are you still trying to cling to their selfish whims?
+Are you still trying to cling 
+to their selfish whims?
 
-192
+212
 00:18:34,164 --> 00:18:35,840
 Just leave me alone!
 
-193
+213
 00:18:36,519 --> 00:18:40,240
-I have no choice. If you still will not wake up to the truth, then I will do this.
+I have no choice. If you still will not 
+wake up to the truth, then I will do this.
 
-194
-00:18:52,880 --> 00:18:53,880
-(Laughs)
+214
+00:18:55,249 --> 00:18:59,128
+Thank goodness! Father, 
+you're feeling better!
 
-195
-00:18:55,249 --> 00:18:58,980
-Thank goodness! Father, you're feeling better!
-
-196
+215
 00:19:00,475 --> 00:19:01,475
 Stay back!
 
-197
+216
 00:19:02,979 --> 00:19:04,040
 It's a monster!
 
-198
+217
 00:19:04,699 --> 00:19:05,780
 Father...
 
-199
+218
 00:19:06,079 --> 00:19:08,520
 It's a monster! Carlo, get rid of it!
 
-200
+219
 00:19:10,139 --> 00:19:11,520
 Father...
 
-201
-00:19:12,499 --> 00:19:15,620
-I have no use for a monster! Throw it away at once! Don't look at me!
+220
+00:19:12,506 --> 00:19:16,330
+I have no use for a monster! Throw it out
+at once! Looking at it makes me sick!
 
-202
-00:19:16,980 --> 00:19:18,740
+221
+00:19:17,425 --> 00:19:18,740
 Father, please help me!
 
-203
-00:19:18,741 --> 00:19:22,600
-Stop it! I said stop! No, please!
+222
+00:19:19,498 --> 00:19:22,600
+Stop it! I said stop! No, no!
 
-204
-00:19:49,980 --> 00:19:50,980
-*gasp*
+223
+00:19:59,769 --> 00:20:02,078
+Grandpa! Grandpa!
 
-205
-00:19:59,769 --> 00:20:02,360
-Grandpa! Grandpaaa!
+224
+00:20:04,243 --> 00:20:07,480
+Grandpa, it's me! It's Mokku!
 
-206
-00:20:02,634 --> 00:20:07,480
-Grandpa, it's me! It's me!
+225
+00:20:07,929 --> 00:20:12,464
+What? That boy became the 
+lord's son, he's not here anymore.
 
-207
-00:20:07,929 --> 00:20:15,360
-What? That boy became the fisherman's son, he's not here anymore. / No, that was me! It's me!
+226
+00:20:13,277 --> 00:20:16,155
+No, you're wrong! I'm 
+that Mokku—it's Mokku!
 
-208
+227
 00:20:16,180 --> 00:20:22,160
-Like I said, I don't have any Mokku! I don't know any Mokku!
+Like I said, I don't have any 
+Mokku! I don't know any Mokku!
 
-209
+228
 00:20:23,664 --> 00:20:28,320
 Forgive me, Grandpa! It was all my fault!
 
-210
+229
 00:20:28,859 --> 00:20:32,420
 Grandpa, please forgive me! Let me inside!
 
-211
-00:20:33,319 --> 00:20:37,880
-Quiet down! Who is it this late at night? Huh? Ain't that Mokku?
+230
+00:20:33,311 --> 00:20:35,760
+Quiet down! Who is it this late at night?
 
-212
+231
+00:20:36,738 --> 00:20:37,880
+Ain't that Mokku?
+
+232
 00:20:39,415 --> 00:20:40,760
 Look at what he's wearing!
 
-213
+233
 00:20:42,959 --> 00:20:44,980
 Hey everyone, look at this pathetic sight!
 
-214
-00:20:45,340 --> 00:20:47,340
-Sounds like his little highness has come crawling back!
+234
+00:20:45,293 --> 00:20:47,340
+Sounds like his little highness 
+has come crawling back!
 
-215
+235
 00:20:47,420 --> 00:20:48,420
 What a joke!
 
-216
-00:20:50,944 --> 00:20:55,580
-After doing whatever the hell you wanted, you think the old man is gonna take you back now?!
+236
+00:20:50,944 --> 00:20:52,667
+After doing whatever the hell you wanted...
 
-217
-00:20:55,620 --> 00:20:57,520
+237
+00:20:52,691 --> 00:20:55,580
+...you think the old man is 
+gonna take you back now?!
+
+238
+00:20:55,620 --> 00:20:57,660
 We went through hell because of him!
 
-218
+239
 00:20:58,014 --> 00:21:00,940
-Come on, no good will come from letting an arrogant brat like him live!
+Come on, no good will come from 
+letting an arrogant brat like him live!
 
-219
+240
 00:21:01,480 --> 00:21:02,480
 Burn him!
 
-220
-00:21:19,949 --> 00:21:21,200
-(Child crying)
+241
+00:21:47,077 --> 00:21:48,608
+Grandpa!
 
-221
-00:21:32,589 --> 00:21:33,640
-(Child crying)
+242
+00:21:57,952 --> 00:21:59,952
+Mokku!
 
-222
+243
 00:22:13,029 --> 00:22:14,760
-Grandpa...
+Hey, it's the old man!
 
-223
+244
 00:22:26,419 --> 00:22:27,720
 Grandpa...
 
-224
+245
 00:22:29,829 --> 00:22:32,920
-My, this has bloomed into quite a magnificent flower.
+My, this has bloomed into 
+quite a magnificent flower.
 
-225
-00:22:34,539 --> 00:22:38,700
+246
+00:22:34,539 --> 00:22:38,793
 Grandpa, I was such a fool. I'm sorry.
 
-226
-00:22:41,540 --> 00:22:42,540
+247
+00:22:41,196 --> 00:22:42,196
 There, there.
 
-227
+248
 00:22:52,269 --> 00:22:56,200
-Moff, do you understand Grandfather's kind heart now?
+Mokku, do you understand
+Grandfather's kind heart now?
 
-228
-00:22:57,599 --> 00:23:03,920
-A pure and kind heart. Even if you are poor and times are hard, you must never forget it.
+249
+00:22:57,599 --> 00:22:59,623
+An honest and kind heart.
 
-229
+250
+00:23:00,234 --> 00:23:03,920
+Even through poverty and 
+hardship, you must never forget it.
+
+251
 00:23:05,389 --> 00:23:07,600
-Live well, Moff.
+Live well, Mokku.
 
-230
+252
 00:23:14,639 --> 00:23:15,760
 Grandpa!
 
-231
+253
 00:23:16,140 --> 00:23:17,140
 Mokku!
 
-232
+254
 00:23:33,459 --> 00:23:37,720
-Mokku cannot play the violin made of maple wood very well.
+<i>Mokku cannot play the violin 
+made of maple wood very well.</i>
 
-233
-00:23:38,689 --> 00:23:43,880
-This violin only makes a beautiful sound when Mokku has kindness and compassion in his heart.
+255
+00:23:38,689 --> 00:23:41,122
+<i>This violin only makes a beautiful sound...</i>
 
-234
+256
+00:23:41,146 --> 00:23:43,880
+<i>...when Mokku has kindness 
+and compassion in his heart.</i>
+
+257
 00:23:44,924 --> 00:23:49,940
-And when that beautiful sound is heard, it can bring about miracles.
+<i>And when that beautiful sound is
+heard, it can bring about miracles.</i>
 
-235
-00:23:51,100 --> 00:23:57,140
-Mokku tries to cure the princess's illness, but will the violin be able to soothe her heart?
+258
+00:23:51,100 --> 00:23:53,521
+<i>Mokku tries to cure 
+the princess's illness...</i>
 
-236
+259
+00:23:53,928 --> 00:23:57,140
+<i>...but will the violin be 
+able to soothe her heart?</i>
+
+260
 00:23:58,144 --> 00:24:00,520
-Don't miss next week's Kashi no Ki Mokku!
+<i>Look forward to next week's
+Kashi no Ki Mokku!</i>
 

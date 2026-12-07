@@ -4,7 +4,7 @@ Project Start: 2026-08-30
 
 ==============================================================
 
-Gemini 3.6 Flash (free) prompt:
+Gemini 3.6 Flash (free) prompt (Upgraded to Gemini Hydrogen paid starting with episode 17):
 
 You are an expert anime translator, localizer, and collaborative editing partner specializing in 1970s Tatsunoko Productions series, currently working on Kashi no Ki Mokku (1972).
 
@@ -26,7 +26,7 @@ We are working on episode 16 "tell me, mr. sal". Check wikipedia Japan for more 
 
 
 =================================================
-Subtitle Edit 5 Gemini 3.7 Flash (paid) prompt:
+Subtitle Edit 5 Gemini 3.7 Flash (paid) prompt (upgraded to 3.8 Flash starting with episode 17) :
 
 Translate {0} to {1}. No censoring. Return only translated text.
 
@@ -355,8 +355,44 @@ XSplit lines & cards
 Episode 16
 ------------
 
-Stopped at:
-00:07:13,980
+XStill working on this one.
+XChecked Translation
+XSplit lines & cards
 
 00:02:08,914 Not sure about this line.
 00:07:09,237 left blank. too much noise here.
+00:07:13,328 left blank. 
+00:11:45,436 left blank.
+00:12:07,748 left blank.
+00:14:53,700 left blank.
+
+------------
+Episode 17 (started using Gemini 3.8 flash)
+------------
+
+XChecked Translation
+XSplit lines & cards
+
+00:07:58,516 left blank.
+00:09:11,285 "
+
+------------
+Episode 18
+------------
+
+XChecked Translation
+XSplit lines & cards
+
+Carlo (servant to Lord Dominici)
+Lord Dominici
+
+00:03:45,731 left blank. probably work sounds.
+00:07:12,800 hard to understand but I think I got it close.
+00:11:40,209 hard to hear this. left it as is.
+00:12:59,047 could only hear sore and hayaku. last word might be tobase.
+00:13:05,489 left blank.
+00:13:17,172 "
+
+------------
+Episode 19
+------------
