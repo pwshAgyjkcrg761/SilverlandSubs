@@ -38,7 +38,13 @@ Terms: 人形=puppet, 木の人形=wooden puppet, 孫=grandchild, 親方=Boss, �
 ========================================================
 
 ===================================
-Whisper Settings for v2-large
+Purfview XXL Whisper Settings for v2-large 
+
+--device cuda --compute_type float16 --vad_filter False --condition_on_previous_text False --beam_size 10 --patience 2.0 --no_speech_threshold 0.6 --logprob_threshold -1.0 --suppress_tokens None
+====================================
+
+===================================
+Purfview XXL Whisper Pro Settings for v2-large (upgraded to ASUS Nvidia 5070ti OC ProArt, started using at episode 21)
 
 --device cuda --compute_type float16 --vad_filter False --condition_on_previous_text False --beam_size 10 --patience 2.0 --no_speech_threshold 0.6 --logprob_threshold -1.0 --suppress_tokens None
 ====================================
@@ -58,6 +64,7 @@ ITALICS
 - Puppet show voices
 - Mysterious mirror
 - Story narrator when off-screen
+- Narrated story with a character in the story speaking and no mouth movement.
 - Reciting official documents or rules out loud
 - On-screen text with no voice (signs, notes, title cards)
 - Emphasis on a specific word in spoken dialogue (e.g., You *must* be joking!)
@@ -396,3 +403,30 @@ Lord Dominis
 ------------
 Episode 19
 ------------
+
+XChecked Translation
+XSplit lines & cards
+
+00:09:14,709 best guess here. couldnt hear the audio.
+00:14:24,999 crowd shouting. best guess here.
+00:14:28,210 "
+00:15:09,960 crowd shouthing. left blank.
+00:15:11,460 "
+00:18:08,697 not sure if it is exactly correct but it works.
+
+------------
+Episode 20 
+------------
+
+XChecked Translation
+XSplit lines & cards
+
+00:08:02,583 left blank. too much noise here.
+00:09:54,029 whisper didnt pickup. had to listen for this one.
+00:18:06,560 educated guess. partially reconstructed from listening.
+00:18:13,464 "
+
+------------
+Episode 21 (started using Purfview Whisper XXL Pro here) 
+------------
+
