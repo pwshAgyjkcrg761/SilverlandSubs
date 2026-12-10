@@ -38,13 +38,13 @@ Terms: 人形=puppet, 木の人形=wooden puppet, 孫=grandchild, 親方=Boss, �
 ========================================================
 
 ===================================
-Purfview XXL Whisper Settings for v2-large 
+Purfview Faster Whisper XXL Settings for v2-large (Nvidia 3060 12 GB)
 
 --device cuda --compute_type float16 --vad_filter False --condition_on_previous_text False --beam_size 10 --patience 2.0 --no_speech_threshold 0.6 --logprob_threshold -1.0 --suppress_tokens None
 ====================================
 
 ===================================
-Purfview XXL Whisper Pro Settings for v2-large (upgraded to ASUS Nvidia 5070ti OC ProArt, started using at episode 21)
+Purfview Faster Whisper XXL Pro Settings for v2-large (upgraded to ASUS Nvidia 5070ti OC ProArt 16 GB, started using at episode 21)
 
 --device cuda --compute_type float16 --vad_filter False --condition_on_previous_text False --beam_size 10 --patience 2.0 --no_speech_threshold 0.6 --logprob_threshold -1.0 --suppress_tokens None
 ====================================
@@ -427,6 +427,33 @@ XSplit lines & cards
 00:18:13,464 "
 
 ------------
-Episode 21 (started using Purfview Whisper XXL Pro here) 
+Episode 21 (started using Purfview Faster Whisper XXL Pro here) 
 ------------
 
+*Song in this episode.
+
+XChecked Translation
+XSplit lines & cards
+XFix the song.
+
+
+Leon
+Domenico
+Garigari Island
+General Bernardo Sandro (sounds like Belkurdo)
+Dr. Sorrow (next episode preview)
+
+00:03:22,763 Romaji doesnt match the audio. Still works though.
+00:03:23,961 "
+00:05:57,880 Trails off here.
+00:06:12,680 left blank. too much noise.
+00:07:41,050 "
+00:11:07,698 "
+00:11:11,596 "
+00:14:20,875 Educated guess and reconstructed from audio.
+00:19:01,353 left blank. too much noise.
+00:19:04,627 "
+
+------------
+Episode 22 
+------------
