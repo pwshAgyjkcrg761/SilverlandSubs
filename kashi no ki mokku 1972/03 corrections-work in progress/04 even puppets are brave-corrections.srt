@@ -1,51 +1,51 @@
 ﻿1
 00:01:33,040 --> 00:01:36,020
-Mokku and Grandpa's life
-together was very happy.
+<i>Mokku and Grandpa's life
+together was very happy.</i>
 
 2
 00:01:37,246 --> 00:01:38,080
-But...
+<i>But...</i>
 
 3
 00:01:38,105 --> 00:01:40,518
-...because Grandpa doted
-on Mokku so much...
+<i>...because Grandpa doted
+on Mokku so much...</i>
 
 4
 00:01:40,980 --> 00:01:41,940
-...Redbeard the mouse—
+<i>...Redbeard the mouse—</i>
 
 5
 00:01:41,964 --> 00:01:44,760
-...who had been living there
-long before Mokku—got jealous...
+<i>...who had been living there
+long before Mokku—got jealous...</i>
 
 6
 00:01:45,487 --> 00:01:47,299
-...dragged in the wicked fox Kenken...
+<i>...dragged in the wicked fox Kenken...</i>
 
 7
 00:01:47,714 --> 00:01:50,020
-...and pushed Mokku
-straight into the river.
+<i>...and pushed Mokku
+straight into the river.</i>
 
 8
 00:01:53,945 --> 00:01:55,229
-Fortunately, Mokku was saved...
+<i>Fortunately, Mokku was saved...</i>
 
 9
 00:01:55,729 --> 00:01:58,026
-...by the Oak Tree Fairy...
+<i>...by the Oak Tree Fairy...</i>
 
 10
 00:01:58,237 --> 00:01:59,877
-...but Redbeard didn't give up...
+<i>...but Redbeard didn't give up...</i>
 
 11
 00:02:00,011 --> 00:02:03,290
-...waiting for another
-chance to finish Mokku off.
+<i>...waiting for another
+chance to finish Mokku off.</i>
 
 12
 00:02:10,561 --> 00:02:11,795
@@ -825,7 +825,7 @@ The brat's completely fine?
 
 189
 00:15:28,790 --> 00:15:31,460
-Ah, he's surprisingly tough. Wonder why?
+Ah, he's surprisingly tough. I wonder why.
 
 190
 00:15:32,135 --> 00:15:35,063

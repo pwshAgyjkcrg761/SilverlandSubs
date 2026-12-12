@@ -1,6 +1,6 @@
 ﻿1
 00:01:56,197 --> 00:02:00,280
-The treasure should be 
+The treasure should be
 sunk right here at this red X.
 
 2
@@ -9,22 +9,22 @@ Thats amazing. But is that really true?
 
 3
 00:02:04,106 --> 00:02:07,778
-I'm not lying! My grandpa 
+I'm not lying! My grandpa
 told me our ancestor was...
 
 4
 00:02:07,802 --> 00:02:11,620
-...the sole survivor of a pirate ship 
+...the sole survivor of a pirate ship
 that sank with all its treasure!
 
 5
 00:02:12,040 --> 00:02:15,168
-That's why I searched like crazy 
+That's why I searched like crazy
 through the storage to find this!
 
 6
 00:02:15,341 --> 00:02:19,900
-Still, the sea is deep, isn't it? How are 
+Still, the sea is deep, isn't it? How are
 kids like us supposed to dive down there?
 
 7
@@ -41,7 +41,7 @@ Oh, that's great! He's a wooden puppet...
 
 10
 00:02:31,122 --> 00:02:33,459
-...so he doesn't need to breathe and 
+...so he doesn't need to breathe and
 can stay underwater for a long time.
 
 11
@@ -50,7 +50,7 @@ But wood doesn't sink.
 
 12
 00:02:35,485 --> 00:02:39,940
-You idiot. It's simple. We 
+You idiot. It's simple. We
 just tie weights to him.
 
 13
@@ -67,7 +67,7 @@ You really are a cheapskate.
 
 16
 00:02:46,530 --> 00:02:50,129
-What's a wooden puppet going 
+What's a wooden puppet going
 to do with treasure anyway?
 
 17
@@ -76,7 +76,7 @@ As soon as he finds the treasure...
 
 18
 00:02:51,771 --> 00:02:54,707
-...all we have to do is cut the rope 
+...all we have to do is cut the rope
 and sink him with the weights.
 
 19
@@ -85,7 +85,7 @@ That's our Franco!
 
 20
 00:02:56,284 --> 00:02:59,280
-Now that that's settled, let's figure 
+Now that that's settled, let's figure
 out how to trick Mokku right away.
 
 21
@@ -94,7 +94,7 @@ And we have to build a raft...
 
 22
 00:03:02,771 --> 00:03:05,533
-Guess it's goodbye to 
+Guess it's goodbye to
 our hideout for a while.
 
 23
@@ -119,7 +119,7 @@ Isn't that Franco?
 
 28
 00:03:28,643 --> 00:03:33,152
-Leon, Domenico, it's rare for the three 
+Leon, Domenico, it's rare for the three
 of us to walk to school together!
 
 29
@@ -128,12 +128,12 @@ Heh, school is a total joke!
 
 30
 00:03:35,420 --> 00:03:37,880
-Forget that, Mokku—I've got something 
+Forget that, Mokku—I've got something
 way more interesting to tell you!
 
 31
 00:03:38,010 --> 00:03:41,206
-You two are trying to lure 
+You two are trying to lure
 Mokku away again, aren't you?
 
 32
@@ -142,7 +142,7 @@ Keep your mouth shut, Anna.
 
 33
 00:03:43,700 --> 00:03:46,920
-We're going to look for treasure 
+We're going to look for treasure
 from a sunken pirate ship.
 
 34
@@ -163,17 +163,17 @@ Without a doubt, it's Garigari Island.
 
 38
 00:03:59,100 --> 00:04:02,343
-Stop it, everyone. Don't you 
+Stop it, everyone. Don't you
 know how many ships...
 
 39
 00:04:02,367 --> 00:04:06,022
-...have approached that island 
+...have approached that island
 and sunk from a divine curse?
 
 40
 00:04:06,984 --> 00:04:10,220
-Who cares about that? Or 
+Who cares about that? Or
 are you scared, Mokku?
 
 41
@@ -182,22 +182,22 @@ I-I'm not scared!
 
 42
 00:04:14,099 --> 00:04:17,100
-Mokku, stop it. Grandpa 
+Mokku, stop it. Grandpa
 will worry about you.
 
 43
 00:04:17,265 --> 00:04:21,537
-Mokku, your grandpa will be thrilled if 
+Mokku, your grandpa will be thrilled if
 you bring him back a ton of treasure.
 
 44
 00:04:21,880 --> 00:04:23,567
-Don't come crying to me if 
+Don't come crying to me if
 something happens to you!
 
 45
 00:04:24,175 --> 00:04:28,468
-Well... treasure hunting 
+Well... treasure hunting
 does sound like fun.
 
 46
@@ -215,12 +215,12 @@ Mokku, really...
 
 49
 00:04:33,489 --> 00:04:36,857
-Don't worry about me. Just keep 
+Don't worry about me. Just keep
 it a secret from Grandpa, okay?
 
 50
 00:04:37,505 --> 00:04:40,364
-I'm gonna bring back a whole 
+I'm gonna bring back a whole
 mountain of treasure for him.
 
 51
@@ -301,7 +301,7 @@ Hey, old man!
 
 69
 00:07:14,468 --> 00:07:18,180
-Because of the puppet you made, 
+Because of the puppet you made,
 my precious son is going to die!
 
 70
@@ -311,7 +311,7 @@ Mokku's doing again!
 
 71
 00:07:20,965 --> 00:07:23,340
-We should have destroyed 
+We should have destroyed
 that puppet a long time ago!
 
 72
@@ -320,7 +320,7 @@ You're wrong! You're wrong!
 
 73
 00:07:25,165 --> 00:07:27,760
-It's not the old man's fault, and 
+It's not the old man's fault, and
 it's not Mokku's fault either!
 
 74
@@ -329,12 +329,12 @@ Franco and the boys invited him!
 
 75
 00:07:30,289 --> 00:07:32,674
-Shut up! What good does 
+Shut up! What good does
 saying that now do?!
 
 76
 00:07:32,744 --> 00:07:34,980
-If not for Mokku, this never 
+If not for Mokku, this never
 would have happened!
 
 77
@@ -347,7 +347,7 @@ Anna...
 
 79
 00:07:43,990 --> 00:07:47,069
-...I never should have 
+...I never should have
 carved him from that tree.
 
 80
@@ -368,16 +368,16 @@ Domenico!
 
 84
 00:08:52,494 --> 00:08:55,980
-Hey, everyone, we survived! 
+Hey, everyone, we survived!
 We beat the storm!
 
 85
 00:08:57,760 --> 00:08:58,816
-Banzai!
+Hooray!
 
 86
 00:08:58,840 --> 00:08:59,840
-Banzai!
+Hooray!
 
 87
 00:09:06,979 --> 00:09:08,220
@@ -389,17 +389,17 @@ I'm starving.
 
 89
 00:09:13,030 --> 00:09:17,271
-It's no good. The food got soaked 
+It's no good. The food got soaked
 in seawater, so we can't eat it.
 
 90
 00:09:18,182 --> 00:09:22,386
-I wish I had some of Mom's coffee 
+I wish I had some of Mom's coffee
 right now... Franco, let's go home!
 
 91
 00:09:23,177 --> 00:09:27,587
-But the sail blew away in the 
+But the sail blew away in the
 storm. We can't go back anymore.
 
 92
@@ -424,7 +424,7 @@ Huh?
 
 97
 00:10:11,286 --> 00:10:13,469
-Even if a fish mistakes 
+Even if a fish mistakes
 you for bait and bites...
 
 98
@@ -443,7 +443,7 @@ No, I'm scared.
 
 101
 00:10:22,840 --> 00:10:26,365
-Don't be like that, Mokku, please! 
+Don't be like that, Mokku, please!
 You want the treasure, don't you?
 
 102
@@ -456,12 +456,12 @@ Mokku, you can't become human...
 
 104
 00:10:30,376 --> 00:10:33,181
-...until you understand what it 
+...until you understand what it
 feels like to be hungry like us.
 
 105
 00:10:33,655 --> 00:10:38,580
-That's right. Unlike puppets, being 
+That's right. Unlike puppets, being
 hungry is really painful for humans.
 
 106
@@ -490,7 +490,7 @@ Sure, all right.
 
 112
 00:11:42,229 --> 00:11:45,220
-Even a shark like that tastes 
+Even a shark like that tastes
 good when you're starving.
 
 113
@@ -499,12 +499,12 @@ I'm counting on you again, Mokku.
 
 114
 00:11:48,378 --> 00:11:51,314
-But when we find the treasure, 
+But when we find the treasure,
 we'll split it fifty-fifty.
 
 115
 00:11:51,338 --> 00:11:54,196
-Don't worry, I won't treat you unfairly 
+Don't worry, I won't treat you unfairly
 just because you're a puppet.
 
 116
@@ -521,7 +521,7 @@ Leon, could it be...
 
 119
 00:12:16,179 --> 00:12:19,713
-We did it! We did it! 
+We did it! We did it!
 That's Garigari Island!
 
 120
@@ -530,12 +530,12 @@ We're the only ones who made it...
 
 121
 00:12:21,876 --> 00:12:24,923
-...to the island everyone 
+...to the island everyone
 feared for its divine curse!
 
 122
 00:12:41,385 --> 00:12:44,240
-Right here! The treasure 
+Right here! The treasure
 is right under this raft!
 
 123
@@ -556,12 +556,12 @@ Please! I'm counting on you, Mokku!
 
 127
 00:12:55,714 --> 00:12:58,675
-Listen up. If you find the pirate 
+Listen up. If you find the pirate
 ship, search it thoroughly!
 
 128
 00:12:59,039 --> 00:13:01,899
-Remember your promise! 
+Remember your promise!
 About splitting it fifty-fifty!
 
 129
@@ -574,12 +574,12 @@ Now go on.
 
 131
 00:13:19,489 --> 00:13:22,356
-How beautiful... I sure wish 
+How beautiful... I sure wish
 Grandpa could see this.
 
 132
 00:13:28,608 --> 00:13:31,535
-The fool dove down without 
+The fool dove down without
 suspecting a thing.
 
 133
@@ -588,7 +588,7 @@ Once he finds the treasure...
 
 134
 00:13:33,684 --> 00:13:36,500
-...all we have to do is haul it up, 
+...all we have to do is haul it up,
 cut the rope, and that'll be that.
 
 135
@@ -617,7 +617,7 @@ Did something happen?
 
 141
 00:17:02,049 --> 00:17:09,680
-Grandpa, I'm sorry. Even after I found 
+Grandpa, I'm sorry. Even after I found
 the treasure... Huh? The lid is open!
 
 142
@@ -630,12 +630,12 @@ What? It's a puppet just like me...
 
 144
 00:17:16,403 --> 00:17:18,936
-Poor thing, locked up 
+Poor thing, locked up
 in a place like this...
 
 145
 00:17:21,290 --> 00:17:23,595
-What an amazing sword! 
+What an amazing sword!
 Maybe I'll put it to use.
 
 146
@@ -656,37 +656,37 @@ Mokku! Oh, Mokku! Mokku!
 
 150
 00:18:00,939 --> 00:18:05,308
-Mokku is dead. It's a curse from 
+Mokku is dead. It's a curse from
 God! Come on, everyone, turn back!
 
 151
 00:18:05,745 --> 00:18:12,573
-P-Please, wait! Mokku isn't dead! 
+P-Please, wait! Mokku isn't dead!
 Mokku, please come back to me!
 
 152
 00:18:12,859 --> 00:18:15,915
-If we stay here, who knows when 
+If we stay here, who knows when
 God's curse might strike again!
 
 153
 00:18:15,939 --> 00:18:19,400
-Turn the ship around! Mokku 
+Turn the ship around! Mokku
 is better off dead anyway!
 
 154
 00:18:21,479 --> 00:18:24,126
-That's right. It's better 
+That's right. It's better
 for the children...
 
 155
 00:18:24,150 --> 00:18:26,905
-...that a troublemaking puppet 
+...that a troublemaking puppet
 like that is gone anyway.
 
 156
 00:18:28,174 --> 00:18:31,345
-P-Please, everyone, I beg 
+P-Please, everyone, I beg
 of you. Mokku... Mokku...
 
 157
@@ -695,12 +695,12 @@ Please! Look for him. I beg of you!
 
 158
 00:18:35,829 --> 00:18:37,880
-Well, I understand how 
+Well, I understand how
 you feel, old man, but...
 
 159
 00:18:38,174 --> 00:18:39,986
-This is Garigari Island. No 
+This is Garigari Island. No
 one can come near this place.
 
 160
@@ -709,7 +709,7 @@ It's dangerous to stay here any longer.
 
 161
 00:18:45,319 --> 00:18:47,860
-If a puppet like that is still 
+If a puppet like that is still
 alive, he'll float right up.
 
 162
@@ -726,12 +726,12 @@ Hey, that's an anglerfish!
 
 165
 00:20:07,168 --> 00:20:10,520
-A giant anglerfish monster! Is 
+A giant anglerfish monster! Is
 that what was sinking the ships?!
 
 166
 00:20:11,779 --> 00:20:14,500
-Look! The clouds over Garigari 
+Look! The clouds over Garigari
 Island are clearing away!
 
 167
@@ -749,7 +749,7 @@ down the monster? Pretty impressive.
 
 170
 00:20:33,660 --> 00:20:36,860
-Grandpa, I took down 
+Grandpa, I took down
 the monster of the deep!
 
 171
@@ -758,7 +758,7 @@ Wh-What are you doing, Grandpa?!
 
 172
 00:20:41,640 --> 00:20:45,633
-Don't you feel bad for worrying everyone 
+Don't you feel bad for worrying everyone
 like this?! Adventures are fine...
 
 173
@@ -767,7 +767,7 @@ like this?! Adventures are fine...
 
 174
 00:20:49,124 --> 00:20:53,020
-But causing trouble for other people 
+But causing trouble for other people
 is the one thing you must never do!
 
 175
@@ -776,7 +776,7 @@ I'm sorry, Grandpa.
 
 176
 00:21:04,239 --> 00:21:09,720
-Franco, there was no treasure. 
+Franco, there was no treasure.
 But instead, I rescued a puppet!
 
 177
@@ -796,7 +796,7 @@ Koki, koki, koki, kon, what is that sound?
 180
 00:21:47,129 --> 00:21:50,140
 ♪ Kibori de jisan nomi no oto ♪
-The sound of an old man's 
+The sound of an old man's
 chisel carving wood
 
 181
@@ -812,7 +812,7 @@ That wonderful puppet is Mokku!
 183
 00:21:58,900 --> 00:22:02,688
 ♪ Wa ha ha ureshii ikeru yo da ♪
-Wa ha ha, I'm so happy, 
+Wa ha ha, I'm so happy,
 looks like I can do it!
 
 184
@@ -831,17 +831,17 @@ This skeleton is General Bernardo Sandro...
 
 187
 00:22:21,780 --> 00:22:24,547
-...who went missing after 
+...who went missing after
 being captured by pirates!
 
 188
 00:22:24,824 --> 00:22:27,060
-Grandfather, Mokku has 
+Grandfather, Mokku has
 done a great deed here!
 
 189
 00:22:27,424 --> 00:22:30,253
-He brought back the skeleton of 
+He brought back the skeleton of
 the missing General Sandro...
 
 190
@@ -850,7 +850,7 @@ the missing General Sandro...
 
 191
 00:22:32,419 --> 00:22:35,740
-Thanks to him, we can 
+Thanks to him, we can
 fish here in peace now.
 
 192
@@ -863,7 +863,7 @@ A skeleton is the remains of a human...
 
 194
 00:22:40,139 --> 00:22:43,260
-W-Wait, hold on. There's no 
+W-Wait, hold on. There's no
 point in telling Mokku that.
 
 195
@@ -897,17 +897,17 @@ Grandpa...
 
 202
 00:23:33,879 --> 00:23:38,260
-<i>One day, an eccentric old man named 
+<i>One day, an eccentric old man named
 Dr. Sorrow arrives in Mokku's village.</i>
 
 203
 00:23:39,016 --> 00:23:43,722
-<i>They say the medicine he created can 
+<i>They say the medicine he created can
 bring happiness to everyone in the world.</i>
 
 204
 00:23:44,303 --> 00:23:47,052
-<i>However, the medicine he 
+<i>However, the medicine he
 made for the villagers...</i>
 
 205
@@ -916,12 +916,12 @@ made for the villagers...</i>
 
 206
 00:23:49,429 --> 00:23:52,560
-<i>Enraged, the villagers set 
+<i>Enraged, the villagers set
 fire to the doctor's hut.</i>
 
 207
 00:23:53,254 --> 00:23:58,200
-<i>Mokku was promised a medicine to make 
+<i>Mokku was promised a medicine to make
 him human. Can he save the doctor?</i>
 
 208
