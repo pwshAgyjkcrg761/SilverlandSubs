@@ -458,6 +458,9 @@ Dr. Sorrow (next episode preview)
 Episode 22 
 ------------
 
+XChecked Translation
+XSplit lines & cards
+
 Dr. Sorrow
 Enrico
 
@@ -470,4 +473,40 @@ Enrico
 
 ------------
 Episode 23
+------------
+
+XChecked Translation
+XSplit lines & cards
+
+00:03:13,700 educated guess. partialy reconstructed from audio.
+00:03:47,197 "
+00:05:06,872 left blank.
+00:07:23,160 left blank.
+00:09:33,679 educated guess. crossing the bridge chanting
+00:09:34,810 "
+00:09:35,692 "
+00:09:36,874 "
+00:09:38,403 "
+00:15:54,174 Did not get picked up well. This should be pretty close though.
+00:16:00,236 "
+
+------------
+Episode 24
+------------
+
+Translation Note:
+Note: In Japanese, "ningyo" means both "puppet" and "mermaid."
+Add around 00:02:55,260.
+
+sideshow boss
+showman
+Mermaid Princess
+Mermaid Island
+Mermaid Kingdom
+mermaid elder
+
+00:10:15,905 LOCAL: used "Aye" here.
+
+------------
+Episode 25
 ------------
