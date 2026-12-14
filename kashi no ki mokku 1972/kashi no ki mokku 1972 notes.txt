@@ -1,6 +1,8 @@
 Kashi no ki Mokku (Mock of the Oak) 1972
 
 Project Start: 2026-08-30
+SRT: 6 hrs x 52 episodes
+
 
 ==============================================================
 
@@ -498,6 +500,9 @@ Translation Note:
 Note: In Japanese, "ningyo" means both "puppet" and "mermaid."
 Add around 00:02:55,260.
 
+XChecked Translation
+XSplit lines & cards
+
 sideshow boss
 showman
 Mermaid Princess
@@ -509,4 +514,22 @@ mermaid elder
 
 ------------
 Episode 25
+------------
+
+Mermaid Princess name is Harin.
+Sea Cucumber Monster
+True-Heard Monster
+
+XChecked Translation
+XSplit lines & cards
+
+00:07:30,210 left blank probably work sounds.
+00:09:30,999 used "Grandma" here eventhough I dont know their relation.
+00:09:47,969 "
+00:11:53,358 left blank. probably just noise.
+00:13:57,010 Harin leaving it like this since it is a mermaid name but could be Helen. Could also be Karin.
+00:19:47,873 left blank. probably nothing.
+
+------------
+Episode 26
 ------------
