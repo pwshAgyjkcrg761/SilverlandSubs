@@ -1,0 +1,988 @@
+﻿1
+00:01:39,619 --> 00:01:41,260
+Doctor, how is he?
+
+2
+00:01:42,774 --> 00:01:46,580
+Hmm. His heart has grown quite weak. After all, he's an old man.
+
+3
+00:01:47,319 --> 00:01:49,540
+It's critical. He might not last past tomorrow.
+
+4
+00:01:51,769 --> 00:01:55,400
+Doctor, I'll do anything! Please cure Grandpa!
+
+5
+00:01:56,620 --> 00:02:00,280
+If only we had that medicinal herb, there might be a chance, but...
+
+6
+00:02:00,560 --> 00:02:01,560
+A medicinal herb?
+
+7
+00:02:02,419 --> 00:02:04,180
+A plant used as medicine.
+
+8
+00:02:05,109 --> 00:02:07,940
+What kind of herb is it? I'll go get it!
+
+9
+00:02:08,054 --> 00:02:10,340
+That's just not possible.
+
+10
+00:02:10,880 --> 00:02:11,880
+Why not?
+
+11
+00:02:13,230 --> 00:02:17,000
+The herb is called Snake Mountain Digitalis.
+
+12
+00:02:19,670 --> 00:02:27,420
+They say it only grows atop the cliff just beyond the huge cave at the summit of Snake Mountain.
+
+13
+00:02:29,850 --> 00:02:35,720
+However, about a hundred years ago, a three-headed giant serpent took up residence in that cave...
+
+14
+00:02:36,644 --> 00:02:40,840
+...and it devours any human who comes looking for the herb.
+
+15
+00:02:42,030 --> 00:02:44,880
+But that herb will cure Grandpa, right?
+
+16
+00:02:44,881 --> 00:02:49,400
+It works wonders. / Then I'll go get it!
+
+17
+00:02:50,500 --> 00:02:58,380
+No, Mokku, you can't! You mustn't go! / Why? I'll do anything if it makes Grandpa better!
+
+18
+00:02:59,820 --> 00:03:05,840
+I'll be a good boy, and I'll study hard! Grandpa is the most important person in the world to me!
+
+19
+00:03:08,600 --> 00:03:14,020
+"I'd rather die than be sent to a place like that! What are you saying, Grandpa?"
+
+20
+00:03:18,535 --> 00:03:26,360
+"Don't go. Not a single soul who went after that medicinal herb has ever returned alive. You must not go, Mokku!"
+
+21
+00:03:32,980 --> 00:03:34,660
+"I'm going!"
+
+22
+00:03:35,214 --> 00:03:36,640
+"What? Mokku?"
+
+23
+00:03:37,150 --> 00:03:42,840
+"That's right, Boss Kenken. We can't let that cheeky brat Mokku play the hero."
+
+24
+00:03:44,320 --> 00:03:47,960
+"So, if we beat Mokku to the punch and get that herb ourselves..."
+
+25
+00:03:48,060 --> 00:03:50,580
+"The old man will be saved, Redbeard will be thrilled with us,"
+
+26
+00:03:50,945 --> 00:03:54,420
+"and we'll finally get our hands on some food! How about that?"
+
+27
+00:03:54,780 --> 00:04:00,820
+"And to top it off, Mokku will get torn to shreds by that three-headed serpent!"
+
+28
+00:04:01,775 --> 00:04:05,700
+"Exactly! There's no way we're letting Mokku hog all the glory!"
+
+29
+00:04:05,999 --> 00:04:08,120
+"A three-headed serpent is a piece of cake!"
+
+30
+00:04:08,394 --> 00:04:09,400
+"All right! Move out!"
+
+31
+00:04:13,380 --> 00:04:18,339
+[[NO AUDIO]]
+
+32
+00:04:27,380 --> 00:04:28,380
+[[LAUGHTER]]
+
+33
+00:04:29,180 --> 00:04:32,260
+"How about that? The old noggin works a little different, don't it?"
+
+34
+00:04:32,780 --> 00:04:33,100
+[[LAUGHTER]]
+
+35
+00:04:33,200 --> 00:04:36,880
+"Boss, you really are sharp as a tack!"
+
+36
+00:04:37,235 --> 00:04:38,235
+"Come on, let's move."
+
+37
+00:04:39,080 --> 00:04:39,400
+[[LAUGHTER]]
+
+38
+00:04:39,401 --> 00:04:40,401
+"Let's go."
+
+39
+00:04:40,800 --> 00:04:42,240
+"Left, right, left, right..."
+
+40
+00:04:49,120 --> 00:04:51,060
+(Fast-forward)
+
+41
+00:04:53,970 --> 00:04:55,380
+No, I've got to hurry.
+
+42
+00:04:56,780 --> 00:04:58,260
+Hey, come on in!
+
+43
+00:04:58,485 --> 00:04:59,485
+Huh, me?
+
+44
+00:05:01,760 --> 00:05:03,340
+But I'm in a hurry.
+
+45
+00:05:06,640 --> 00:05:08,780
+What are you doing? Hurry up.
+
+46
+00:05:17,715 --> 00:05:18,715
+(Grandpa weeping)
+
+47
+00:05:19,765 --> 00:05:21,340
+(Grandpa weeping)
+
+48
+00:05:21,750 --> 00:05:22,750
+(Grandpa weeping)
+
+49
+00:05:27,070 --> 00:05:28,680
+I turn my back for one second, and look at this.
+
+50
+00:05:30,930 --> 00:05:33,540
+Mokku! Did you forget about Grandpa?
+
+51
+00:05:33,880 --> 00:05:35,160
+I know!
+
+52
+00:05:35,575 --> 00:05:38,500
+If you don't get the medicinal herbs soon, Grandpa is going to die!
+
+53
+00:05:39,580 --> 00:05:43,080
+Leave me alone! Quit your nagging!
+
+54
+00:05:44,040 --> 00:05:45,300
+Huh? What's wrong?
+
+55
+00:05:46,140 --> 00:05:48,440
+An annoying fly buzzed over here.
+
+56
+00:05:48,585 --> 00:05:49,585
+A fly?
+
+57
+00:05:50,340 --> 00:05:51,960
+All right...
+
+58
+00:05:54,925 --> 00:05:56,660
+C-C-Cut it out!
+
+59
+00:05:57,420 --> 00:05:59,660
+It tickles...
+
+60
+00:06:06,530 --> 00:06:07,680
+That's not what I meant!
+
+61
+00:06:08,380 --> 00:06:10,060
+Is this guy crazy?
+
+62
+00:06:12,165 --> 00:06:14,480
+Idiot! Get out of here!
+
+63
+00:06:19,440 --> 00:06:24,740
+What a disaster! That damn cricket! Well, Mokku, have you learned your lesson?
+
+64
+00:06:26,795 --> 00:06:28,300
+What are you talking about?!
+
+65
+00:06:29,720 --> 00:06:36,300
+Mokku, this is no time to be dancing! If you don't hurry, Redbeard and Kenken's gang will beat you to it!
+
+66
+00:06:37,100 --> 00:06:39,260
+Huh? Kenken and the others are after the herbs, too?
+
+67
+00:06:40,390 --> 00:06:44,660
+I see... And here I was, dillydallying...
+
+68
+00:06:45,320 --> 00:06:48,540
+We haven't lost yet! Hurry, Mokku!
+
+69
+00:06:50,590 --> 00:06:52,060
+All right! I'm not gonna lose!
+
+70
+00:06:53,465 --> 00:06:55,700
+But... this is strange...
+
+71
+00:06:57,010 --> 00:07:01,700
+The road just keeps getting wider, and there isn't a single mountain in sight.
+
+72
+00:07:03,160 --> 00:07:04,680
+Come to think of it, you're right.
+
+73
+00:07:05,620 --> 00:07:08,220
+Hey, you're a ghost, so you must know, right?
+
+74
+00:07:08,760 --> 00:07:12,420
+Ghosts aren't gods. There are things I don't know, too.
+
+75
+00:07:13,750 --> 00:07:14,750
+Um...
+
+76
+00:07:20,150 --> 00:07:23,280
+Excuse me, Grandfather, does this road lead to Snake Mountain?
+
+77
+00:07:24,330 --> 00:07:25,960
+Snake Mountain?!
+
+78
+00:07:27,140 --> 00:07:29,520
+If you know, Grandfather, please tell me.
+
+79
+00:07:30,560 --> 00:07:34,660
+Well, I could tell you, but look, the way you came is north.
+
+80
+00:07:35,630 --> 00:07:36,640
+The way I came?
+
+81
+00:07:37,960 --> 00:07:40,220
+There's a signpost at the fork in the road.
+
+82
+00:07:41,280 --> 00:07:42,280
+That's strange.
+
+83
+00:07:43,100 --> 00:07:44,800
+Hey, are you really going?
+
+84
+00:07:45,220 --> 00:07:46,220
+Thank you!
+
+85
+00:07:46,960 --> 00:07:49,020
+God, please save him.
+
+86
+00:07:53,910 --> 00:07:57,960
+Huh? When I looked at it, it was definitely pointing left...
+
+87
+00:07:58,110 --> 00:07:59,720
+Kenken and the others must have done this!
+
+88
+00:08:00,330 --> 00:08:03,100
+It's late already, so we should stay the night in this village.
+
+89
+00:08:03,340 --> 00:08:05,640
+Shut up! I'm in a hurry!
+
+90
+00:08:09,015 --> 00:08:12,840
+What?! You're the one who took detours and made us late...
+
+91
+00:08:13,440 --> 00:08:15,900
+Though maybe Snake Mountain at night will be all right...
+
+92
+00:08:23,300 --> 00:08:24,360
+(Cry)
+
+93
+00:08:28,490 --> 00:08:29,490
+(Scream)
+
+94
+00:08:30,780 --> 00:08:33,340
+Damn it, I'm not gonna lose!
+
+95
+00:08:56,360 --> 00:08:57,360
+Grandpa...
+
+96
+00:09:00,649 --> 00:09:02,060
+Grandpa, don't die.
+
+97
+00:09:03,269 --> 00:09:05,400
+Don't die until I get back.
+
+98
+00:09:25,805 --> 00:09:26,680
+Here it is!
+
+99
+00:09:26,815 --> 00:09:30,200
+Brother, I'm getting scared for some reason...
+
+100
+00:09:32,240 --> 00:09:35,460
+Stop trembling and just follow me!
+
+101
+00:09:36,080 --> 00:09:37,080
+Come on, let's go!
+
+102
+00:09:38,709 --> 00:09:43,660
+Even so, my legs just won't move forward. I wonder why?
+
+103
+00:09:45,135 --> 00:09:46,740
+Float! Float!
+
+104
+00:09:47,840 --> 00:09:48,980
+That was a surprise!
+
+105
+00:09:58,920 --> 00:09:59,260
+(roar)
+
+106
+00:09:59,261 --> 00:10:01,500
+(Man) Look out! Look out!
+
+107
+00:10:10,520 --> 00:10:10,860
+(roar)
+
+108
+00:10:10,861 --> 00:10:13,820
+Ha ha ha!
+
+109
+00:10:25,700 --> 00:10:33,700
+Why, it's the Great Three-Headed Serpent! "What business do you have here?" We brought you some fine sake, so please have a drink.
+
+110
+00:10:34,480 --> 00:10:36,900
+What? Fine sake?
+
+111
+00:10:37,060 --> 00:10:38,540
+Yes, that's right.
+
+112
+00:10:40,820 --> 00:10:43,660
+Come to think of it, we haven't had any since that last offering.
+
+113
+00:10:43,900 --> 00:10:47,440
+Sake is our favorite. Hand it over, quick!
+
+114
+00:10:48,620 --> 00:10:51,140
+Right here. Take a look, take a look!
+
+115
+00:10:51,840 --> 00:10:57,380
+Bringing an offering all the way deep into these mountains... you're good kids. I'll spare your lives.
+
+116
+00:10:57,845 --> 00:11:00,220
+Thank you so much. Here you go.
+
+117
+00:11:04,520 --> 00:11:07,160
+[[MUSIC]]
+
+118
+00:11:28,059 --> 00:11:38,660
+*gulp gulp* ...Wait, that tasted a bit strange. / No, it shouldn't taste strange at all!
+
+119
+00:11:38,985 --> 00:11:43,120
+Is that all? Give us more! A sip like this doesn't even hit the spot.
+
+120
+00:11:43,570 --> 00:11:47,320
+If there's no booze, maybe we'll just swallow you instead!
+
+121
+00:11:49,309 --> 00:11:53,320
+Brother Kenken, the sleeping potion isn't working. That's weird...
+
+122
+00:11:53,440 --> 00:11:54,640
+Shut up, you idiot!
+
+123
+00:11:55,420 --> 00:11:57,320
+What? A sleeping potion?
+
+124
+00:11:57,805 --> 00:12:05,740
+Trying to slip us that won't work! Sleeping potions don't do a damn thing to us. Cut it out!
+
+125
+00:12:05,860 --> 00:12:08,640
+Someone's angry. What's going on?
+
+126
+00:12:08,980 --> 00:12:10,160
+Hey, wait! Stop!
+
+127
+00:12:16,280 --> 00:12:17,300
+Let go of me!
+
+128
+00:12:18,700 --> 00:12:20,780
+I don't want to break!
+
+129
+00:12:20,820 --> 00:12:22,820
+And take this, too...!
+
+130
+00:12:23,560 --> 00:12:24,560
+Ah!
+
+131
+00:12:31,959 --> 00:12:33,560
+(Man) Help me!
+
+132
+00:12:36,809 --> 00:12:42,480
+(Man) Help me!
+
+133
+00:12:42,829 --> 00:12:48,500
+(Man) Ouch!
+
+134
+00:12:49,309 --> 00:12:52,900
+(Man) You insolent little runt! I've had enough of you!
+
+135
+00:12:53,140 --> 00:12:54,920
+(Man) Humans taste so much better!
+
+136
+00:12:55,340 --> 00:13:00,660
+(Man) You little... Ah, I am so exhausted.
+
+137
+00:13:31,989 --> 00:13:34,740
+Aaargh!
+
+138
+00:13:41,109 --> 00:13:42,120
+Where do you think you're going?!
+
+139
+00:13:43,929 --> 00:13:49,760
+Hey, Bel, hogging the prey to yourself is cruel! Our heads might be different, but we share the same stomach!
+
+140
+00:13:51,060 --> 00:13:54,280
+Something's wrong, though. That runt isn't digesting!
+
+141
+00:13:54,865 --> 00:13:57,660
+My stomach feels strange.
+
+142
+00:14:11,589 --> 00:14:12,940
+I have to get back soon...
+
+143
+00:14:14,049 --> 00:14:17,540
+If I don't bring these medicinal herbs back, Grandpa is going to die!
+
+144
+00:14:23,249 --> 00:14:25,320
+I have to get out of here somehow.
+
+145
+00:14:40,589 --> 00:14:44,920
+Oak Tree Fairy, I knew you'd come to help me!
+
+146
+00:14:45,509 --> 00:14:48,420
+Mokku, that is beyond my power.
+
+147
+00:14:49,709 --> 00:14:55,300
+Don't say that, please help me! I came to get medicinal herbs for Grandpa!
+
+148
+00:14:55,635 --> 00:14:58,820
+Always depending on others. That is your bad habit.
+
+149
+00:15:00,085 --> 00:15:04,360
+No matter how hard or painful it is, you must not rely on others.
+
+150
+00:15:05,460 --> 00:15:07,460
+You will never become a real human that way.
+
+151
+00:15:07,980 --> 00:15:09,720
+Then what should I do?
+
+152
+00:15:10,875 --> 00:15:12,700
+You must fight with your own strength.
+
+153
+00:15:13,729 --> 00:15:16,640
+But there's no way I can beat such a giant serpent!
+
+154
+00:15:17,689 --> 00:15:19,680
+That is why you must use your wits.
+
+155
+00:15:20,320 --> 00:15:21,320
+My wits?
+
+156
+00:15:21,440 --> 00:15:23,720
+Listen carefully, Mokku.
+
+157
+00:15:24,580 --> 00:15:30,160
+Of the three heads, Belga in the middle is arrogant and extremely greedy.
+
+158
+00:15:31,115 --> 00:15:34,920
+Perotti on the left is short-tempered and the biggest glutton.
+
+159
+00:15:36,125 --> 00:15:39,440
+Giacomo is lazy and full of envy.
+
+160
+00:15:40,305 --> 00:15:42,700
+You must use their personalities to your advantage.
+
+161
+00:15:43,999 --> 00:15:49,980
+A real human must endure, no matter how hard or painful things get.
+
+162
+00:15:51,105 --> 00:15:53,280
+You must never give in to despair.
+
+163
+00:15:54,285 --> 00:15:55,480
+Do you understand, Mokku?
+
+164
+00:15:58,220 --> 00:16:01,120
+Wait! That's not enough to go on!
+
+165
+00:16:07,129 --> 00:16:08,600
+Wait, that's not right!
+
+166
+00:16:15,940 --> 00:16:18,160
+[[MUSIC]]
+
+167
+00:16:31,829 --> 00:16:37,780
+Aaaaargh! What did you say?!
+
+168
+00:16:39,029 --> 00:16:40,680
+Hey, Berger, what did you just say?
+
+169
+00:16:41,560 --> 00:16:42,840
+I didn't say a damn thing.
+
+170
+00:16:43,750 --> 00:16:47,000
+Yes you did! You definitely said you'd keep all the feast for yourself!
+
+171
+00:16:47,839 --> 00:16:50,960
+Shut up, why the hell would I say that? Are you half-asleep?!
+
+172
+00:16:51,809 --> 00:16:58,440
+Tasting it on the tongue is the best part of eating! We might share a stomach, but I won't let you be so selfish!
+
+173
+00:16:59,829 --> 00:17:02,580
+Keep flapping your mouth and I'll bite your head off!
+
+174
+00:17:04,440 --> 00:17:07,200
+What? Try it if you think you can!
+
+175
+00:17:07,780 --> 00:17:10,480
+Don't look down on me! I'm the head around here!
+
+176
+00:17:10,959 --> 00:17:13,280
+Just shut up and do what I tell you!
+
+177
+00:17:14,889 --> 00:17:17,400
+You've got some nerve, Berger! Calling yourself the head?!
+
+178
+00:17:17,640 --> 00:17:19,520
+If anyone's the head, it's me!
+
+179
+00:17:20,104 --> 00:17:22,839
+Enough already! What the hell are you bastards shouting about?!
+
+180
+00:17:23,885 --> 00:17:27,760
+I'm obviously the head! If you've got a problem with that, come at me!
+
+181
+00:17:27,761 --> 00:17:36,760
+- What?! - I'll show you! - What?! - What?! - What?! - What?! - What?! - What?!
+
+182
+00:17:37,360 --> 00:17:38,520
+- What?! - What?!
+
+183
+00:17:59,709 --> 00:18:00,760
+Looks like it's over.
+
+184
+00:18:04,009 --> 00:18:07,260
+Serves you right! Now you know the power of the great Berger!
+
+185
+00:18:10,779 --> 00:18:12,600
+Now the world belongs to me!
+
+186
+00:18:16,160 --> 00:18:19,760
+Damn it! Even with two heads, it only had one body!
+
+187
+00:18:29,909 --> 00:18:36,060
+We did it! The giant snake turned on itself and died, and Mokku got eaten! We're on a roll!
+
+188
+00:18:36,519 --> 00:18:39,840
+Even though we only do bad things, I wonder why?
+
+189
+00:18:39,940 --> 00:18:41,760
+Shut up! Keep your mouth shut!
+
+190
+00:18:42,680 --> 00:18:43,680
+Keeper!
+
+191
+00:18:44,200 --> 00:18:45,300
+He didn't get away!
+
+192
+00:18:46,055 --> 00:18:47,420
+He didn't run!
+
+193
+00:18:51,960 --> 00:18:52,960
+Found it!
+
+194
+00:19:00,139 --> 00:19:01,640
+What?!
+
+195
+00:19:04,049 --> 00:19:05,740
+This'll save Grandfather!
+
+196
+00:19:09,269 --> 00:19:14,140
+Ah, that bastard Mokku's still alive! Hide, hide!
+
+197
+00:19:17,584 --> 00:19:19,620
+Behind the grass! Aah!
+
+198
+00:19:21,314 --> 00:19:23,280
+It's gone! Not a single one left!
+
+199
+00:19:26,500 --> 00:19:29,000
+What happened?
+
+200
+00:19:31,239 --> 00:19:33,300
+We took them first!
+
+201
+00:19:34,059 --> 00:19:35,480
+Huh? The medicinal herbs!
+
+202
+00:19:36,920 --> 00:19:38,400
+Not so fast!
+
+203
+00:19:38,819 --> 00:19:42,400
+We're taking these to Grandfather to get our reward, see!
+
+204
+00:19:42,880 --> 00:19:43,880
+N-No way!
+
+205
+00:19:44,559 --> 00:19:45,680
+Cry all you want!
+
+206
+00:19:47,240 --> 00:19:48,240
+Damn it!
+
+207
+00:19:49,495 --> 00:19:51,960
+Now we get to eat feasts every single day!
+
+208
+00:19:52,820 --> 00:19:53,820
+(laughter)
+
+209
+00:19:56,859 --> 00:19:58,940
+Why can't I ever do anything right?
+
+210
+00:19:59,824 --> 00:20:03,500
+Cheer up, Mokku. As long as Grandfather is saved, that's what matters, right?
+
+211
+00:20:04,449 --> 00:20:07,400
+Yeah, I guess so, but...
+
+212
+00:20:08,109 --> 00:20:09,760
+Come on, let's head home.
+
+213
+00:20:13,820 --> 00:20:18,080
+Eleven seconds. Hands together. That was close, too close.
+
+214
+00:20:19,600 --> 00:20:23,000
+Hanakuro, Akamo, watch your footing.
+
+215
+00:20:23,560 --> 00:20:28,480
+Boss Tenten, we can't even see where we're going!
+
+216
+00:20:30,600 --> 00:20:33,720
+Hey! Who told you to grab my tail?! Let go!
+
+217
+00:20:33,979 --> 00:20:37,640
+No way I'm letting go, Boss! Hang on, Boss!
+
+218
+00:20:43,289 --> 00:20:44,860
+Akamo, give me a hand!
+
+219
+00:20:46,080 --> 00:20:52,120
+First, let's get the herb! Quit whining and hurry up and help!
+
+220
+00:21:00,219 --> 00:21:02,640
+Help me!
+
+221
+00:21:09,709 --> 00:21:13,120
+Grandpa, hang on, I'm bringing it right home to you!
+
+222
+00:21:14,279 --> 00:21:15,760
+Watch out, Mokku!
+
+223
+00:21:17,694 --> 00:21:20,860
+I don't care what happens to me!
+
+224
+00:21:22,319 --> 00:21:24,200
+Hah!
+
+225
+00:21:28,580 --> 00:21:29,580
+The medicinal herb!
+
+226
+00:21:37,739 --> 00:21:40,240
+It's just like the Oak Tree Fairy said!
+
+227
+00:21:41,469 --> 00:21:43,840
+Never give up hope, even when things are tough!
+
+228
+00:21:43,975 --> 00:21:44,975
+Whew!
+
+229
+00:22:13,960 --> 00:22:14,960
+Here you go, Grandpa.
+
+230
+00:22:15,300 --> 00:22:21,460
+Thank you, Mokku. Thanks to you, Grandpa will be better in no time.
+
+231
+00:22:23,819 --> 00:22:25,060
+Here, open wide.
+
+232
+00:22:30,709 --> 00:22:32,280
+Ahhh!
+
+233
+00:22:32,284 --> 00:22:35,800
+Damn it! That bastard Mokku, I'll definitely pay him back for this!
+
+234
+00:22:36,524 --> 00:22:41,020
+We're completely worn out and battered. How did this happen...?
+
+235
+00:22:41,159 --> 00:22:46,620
+That obnoxious Mokku... Ow, ow, ouch, ow!
+
+236
+00:22:47,439 --> 00:22:50,160
+Grandpa, everything will be all right now.
+
+237
+00:22:51,619 --> 00:22:52,980
+It is all thanks to Mokku.
+
+238
+00:22:55,169 --> 00:22:57,420
+I'm suddenly so sleepy.
+
+239
+00:23:00,419 --> 00:23:04,400
+Poor thing, you must be exhausted after such a terrible ordeal.
+
+240
+00:23:04,899 --> 00:23:06,920
+Get some good rest.
+
+241
+00:23:09,120 --> 00:23:17,120
+[[NO AUDIO]]
+
+242
+00:23:33,429 --> 00:23:35,140
+An eerie mountain where crows gather.
+
+243
+00:23:36,039 --> 00:23:40,480
+Having saved the life of a young crow, Mokku is guided to this mountain in return.
+
+244
+00:23:41,380 --> 00:23:47,800
+Meeting a Crow Tengu said to possess mysterious powers, Mokku begs to be taught how to fly like a bird.
+
+245
+00:23:48,684 --> 00:23:53,320
+The Crow Tengu agrees to grant his wish if he abides by three conditions.
+
+246
+00:23:54,024 --> 00:23:57,340
+Will Mokku be able to keep his word and take to the skies?
+
+247
+00:23:58,004 --> 00:24:00,220
+Look forward to next week's Kashi no Ki Mokku!
+
