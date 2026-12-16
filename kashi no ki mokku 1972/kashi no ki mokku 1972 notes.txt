@@ -52,6 +52,12 @@ Purfview Faster Whisper XXL Pro Settings for v2-large (upgraded to ASUS Nvidia 5
 ====================================
 
 ===================================
+Purfview Faster Whisper XXL Pro Settings for anime.ja model (upgraded to ASUS Nvidia 5070ti OC ProArt 16 GB, started using at episode 21) (This model is not made for subtitles. Only use this when the other methods fail.)
+
+--device cuda --compute_type float16 --vad_filter True --word_timestamps False --condition_on_previous_text False --beam_size 5
+====================================
+
+===================================
 Subtitle Rules
 
 BOLD
@@ -198,6 +204,9 @@ Songs at (3 songs)
 Episode 05
 ------------
 
+00:13:10,359 Translation note <i>[Note: "Shinzo" (heart) sounds
+like "shirozo" (white elephant)]</i>
+
 *Song/Chants
 
 Named Cast
@@ -206,6 +215,7 @@ No-ra Neko / No-ra (noraneko is straycat or alleycat, nora means stray, she says
 
 00:08:24,279 ?
 00:12:00,665 Translated as Right Now. Changed to Even Tonight.
+
 
 ------------
 Episode 06
@@ -516,12 +526,14 @@ mermaid elder
 Episode 25
 ------------
 
+XChecked Translation
+XSplit lines & cards
+
 Mermaid Princess name is Harin.
 Sea Cucumber Monster
 True-Heard Monster
 
-XChecked Translation
-XSplit lines & cards
+
 
 00:07:30,210 left blank probably work sounds.
 00:09:30,999 used "Grandma" here eventhough I dont know their relation.
@@ -533,6 +545,9 @@ XSplit lines & cards
 ------------
 Episode 26
 ------------
+
+XChecked Translation
+XSplit lines & cards
 
 Snake Mountain Digitalis
 Snake Mountain
@@ -553,5 +568,25 @@ Crow Tengu (next episode preview)
 00:22:30,690 left blank. might be vocalized sfx.
 
 ------------
-Episode 27
+Episode 27 (added an anime.ja srt for this one because Lina's lines are not getting picked up.)
+------------
+
+Lina
+Peppo (baby crow)
+Crow Mountain
+Crow Tengu
+King of the Crows
+Old Man Alfri (next episode preview)
+
+00:01:49,551 educated guess. not exactly right either but close.
+00:02:02,410 "
+00:02:24,844 "
+00:09:44,984 skipped the repeated Helps because there isnt enough room here.
+00:11:57,629 educated guess. not exactly right either but close.
+00:13:38,669 magic pill (not medicine)
+00:14:53,909 left blank. most likely work sounds.
+00:15:46,229 "
+
+------------
+Episode 28
 ------------

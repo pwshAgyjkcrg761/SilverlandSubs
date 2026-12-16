@@ -1,0 +1,985 @@
+﻿1
+00:01:42,895 --> 00:01:44,841
+Nagoya City, 1988! Hurry!
+
+2
+00:01:46,109 --> 00:01:47,860
+Let's finish this in one go!
+
+3
+00:01:48,809 --> 00:01:51,040
+Let's go, hurry!
+
+4
+00:01:53,679 --> 00:01:55,140
+Stop it!
+
+5
+00:01:59,974 --> 00:02:09,800
+Mokku, Mokku, let's get your bottom fixed. Mokku, it hurts.
+
+6
+00:02:13,420 --> 00:02:14,420
+It hurts!
+
+7
+00:02:16,394 --> 00:02:18,480
+You think that's funny?
+
+8
+00:02:19,920 --> 00:02:20,920
+Huh?
+
+9
+00:02:22,304 --> 00:02:23,800
+Smells good.
+
+10
+00:02:24,844 --> 00:02:27,320
+Mokku, after I eat, I'm going to my lessons.
+
+11
+00:02:32,640 --> 00:02:33,700
+I'm exhausted.
+
+12
+00:02:34,210 --> 00:02:35,260
+Feels so good.
+
+13
+00:02:51,400 --> 00:02:52,400
+Amazing.
+
+14
+00:02:55,400 --> 00:02:58,460
+Wonderful. I'd love to fly through the sky, too.
+
+15
+00:02:58,800 --> 00:02:59,920
+It must be so easy.
+
+16
+00:03:00,220 --> 00:03:05,820
+I hate trudging around and sweating. Hmph, you're always looking for ways to slack off, Mokku!
+
+17
+00:03:06,260 --> 00:03:08,900
+Th-That's... not true!
+
+18
+00:03:11,620 --> 00:03:18,400
+If only I could fly...
+
+19
+00:03:20,180 --> 00:03:23,300
+That's it! I'm going to fly through the sky just like that eagle!
+
+20
+00:03:23,420 --> 00:03:25,440
+Wait, can you really fly, Mokku?
+
+21
+00:03:25,900 --> 00:03:27,380
+Not right now, but...
+
+22
+00:03:27,820 --> 00:03:29,280
+Once I learn how to fly...
+
+23
+00:03:29,630 --> 00:03:34,420
+The two of us will have fun flying together. And I won't give Lina a ride!
+
+24
+00:03:34,774 --> 00:03:36,080
+You're mean, Mokku!
+
+25
+00:03:38,900 --> 00:03:40,760
+You're so mean, Mokku!
+
+26
+00:03:40,840 --> 00:03:42,860
+Girls cry over everything.
+
+27
+00:03:43,840 --> 00:03:47,400
+All right, fine. I'll make an exception and let you ride, Lina.
+
+28
+00:03:48,080 --> 00:03:49,080
+Really?
+
+29
+00:03:50,290 --> 00:03:51,290
+Yeah, really.
+
+30
+00:03:51,644 --> 00:03:53,880
+Yay! I love you, Mokku!
+
+31
+00:03:56,420 --> 00:03:57,680
+You have to promise!
+
+32
+00:03:59,080 --> 00:04:00,080
+Filthy...
+
+33
+00:04:02,700 --> 00:04:03,700
+What could it be?
+
+34
+00:04:04,560 --> 00:04:05,560
+What's the matter?
+
+35
+00:04:07,100 --> 00:04:10,580
+Something came down from the tree. It was my hat.
+
+36
+00:04:16,910 --> 00:04:17,910
+Wh-What is that?
+
+37
+00:04:18,560 --> 00:04:19,560
+Huh?
+
+38
+00:04:25,620 --> 00:04:27,480
+Hello! I'm Peppo.
+
+39
+00:04:29,000 --> 00:04:30,120
+How cute!
+
+40
+00:04:31,730 --> 00:04:33,440
+Huh? Cute? As if!
+
+41
+00:04:33,480 --> 00:04:36,880
+I'm sorry, but it was just so funny to me.
+
+42
+00:04:39,050 --> 00:04:40,720
+What's so funny?!
+
+43
+00:04:40,860 --> 00:04:44,140
+Because how could a wooden puppet like you ever fly in the sky?
+
+44
+00:04:44,760 --> 00:04:47,640
+That's not true! I'll learn to fly too!
+
+45
+00:04:48,020 --> 00:04:50,080
+You're so cheeky for a little pipsqueak!
+
+46
+00:04:58,610 --> 00:05:03,520
+Damn it! I'm definitely going to fly! Just you watch!
+
+47
+00:05:06,480 --> 00:05:07,480
+Wait!
+
+48
+00:05:08,940 --> 00:05:09,940
+I...
+
+49
+00:05:24,820 --> 00:05:25,820
+[[FAST-FORWARD]]
+
+50
+00:05:34,450 --> 00:05:36,860
+Mokku, why aren't you eating?
+
+51
+00:05:37,680 --> 00:05:39,700
+Such a hopelessly selfish boy.
+
+52
+00:05:55,590 --> 00:05:59,400
+Grandpa, please make me some wings.
+
+53
+00:05:59,545 --> 00:06:02,100
+I said no, and that's final.
+
+54
+00:06:04,740 --> 00:06:06,900
+I'm tired. I'm getting old.
+
+55
+00:06:07,540 --> 00:06:10,000
+Don't say that! Please make them for me!
+
+56
+00:06:10,245 --> 00:06:11,920
+I want to fly!
+
+57
+00:06:13,090 --> 00:06:26,160
+You troublesome child. How many times do I have to tell you? No matter how brilliant the men who tried, no one has ever been able to fly in the—
+You can do it! I know you can, Grandpa! Because...
+
+58
+00:06:28,430 --> 00:06:30,120
+You're the one who made me!
+
+59
+00:06:31,075 --> 00:06:32,480
+No more excuses!
+
+60
+00:06:34,070 --> 00:06:40,120
+Listen, Mokku. Humans struggle hard just to learn how to walk properly.
+
+61
+00:06:40,670 --> 00:06:45,220
+You'll never become a real person if all you want to do is fly through the air.
+
+62
+00:06:47,090 --> 00:06:50,840
+I just have to fly! / What a hopeless boy.
+
+63
+00:06:51,370 --> 00:06:53,020
+Come on, time for bed.
+
+64
+00:07:15,270 --> 00:07:16,840
+Fly! Come on, fly!
+
+65
+00:07:20,110 --> 00:07:22,200
+Fly! Fly high!
+
+66
+00:07:34,180 --> 00:07:35,900
+I'm flying!
+
+67
+00:07:56,220 --> 00:07:57,380
+[(CRYING)]
+
+68
+00:07:57,381 --> 00:07:59,640
+[(CRYING)]
+
+69
+00:08:05,040 --> 00:08:06,460
+[(CRYING)]
+
+70
+00:08:06,480 --> 00:08:07,120
+[(CRYING)]
+
+71
+00:08:07,121 --> 00:08:08,121
+[(CRYING)]
+
+72
+00:08:09,380 --> 00:08:10,380
+(screaming)
+
+73
+00:08:13,890 --> 00:08:15,820
+Huh? Was it a dream?
+
+74
+00:08:16,500 --> 00:08:17,500
+(screaming)
+
+75
+00:08:25,080 --> 00:08:33,080
+Good night.
+
+76
+00:08:55,980 --> 00:09:00,160
+Something is strange this morning. To see so many crows gathering like this...
+
+77
+00:09:01,390 --> 00:09:04,060
+Haah, as long as they don't ruin the fields.
+
+78
+00:09:15,559 --> 00:09:19,240
+He was so cheeky yesterday. Look, it's that little crow!
+
+79
+00:09:26,790 --> 00:09:27,790
+Good morning!
+
+80
+00:09:29,325 --> 00:09:31,000
+Hello, I'm little Peipon!
+
+81
+00:09:33,920 --> 00:09:36,740
+Help! Help me!
+
+82
+00:09:39,165 --> 00:09:40,400
+Help!
+
+83
+00:09:40,700 --> 00:09:42,740
+Hey! That's what you get for doing bad things!
+
+84
+00:09:42,845 --> 00:09:44,960
+I'll turn you into roasted bird before I close up shop tonight!
+
+85
+00:09:44,961 --> 00:09:47,580
+I'm gonna go light the fire now, so just you wait!
+
+86
+00:09:49,740 --> 00:09:50,740
+Mokku!
+
+87
+00:09:50,960 --> 00:09:54,600
+Ha, serves you right! That's what you get for talking so big.
+
+88
+00:09:54,795 --> 00:09:57,860
+I'm sorry, I really apologize! So please save me!
+
+89
+00:09:59,305 --> 00:10:00,305
+No way!
+
+90
+00:10:00,740 --> 00:10:02,040
+Mokku, please!
+
+91
+00:10:03,480 --> 00:10:04,480
+No!
+
+92
+00:10:05,460 --> 00:10:07,300
+Come on, I'll do anything you say!
+
+93
+00:10:07,760 --> 00:10:08,320
+No!
+
+94
+00:10:08,735 --> 00:10:10,760
+Then I'll make it so you can fly!
+
+95
+00:10:11,619 --> 00:10:12,640
+Huh? Really?
+
+96
+00:10:13,979 --> 00:10:15,740
+But how am I going to fly?
+
+97
+00:10:16,120 --> 00:10:21,580
+That's easy. We just have to ask my king. He can use magic and do anything!
+
+98
+00:10:22,195 --> 00:10:23,300
+Is he a wizard?
+
+99
+00:10:24,069 --> 00:10:27,180
+That's right! He's visiting Crow Mountain. I'll guide you there.
+
+100
+00:10:27,400 --> 00:10:27,920
+Really?
+
+101
+00:10:28,220 --> 00:10:29,260
+Yeah, really.
+
+102
+00:10:29,455 --> 00:10:30,680
+All right, I'll save you then.
+
+103
+00:10:31,960 --> 00:10:32,960
+Thank you!
+
+104
+00:10:36,920 --> 00:10:38,940
+Now I'll get to fly!
+
+105
+00:10:40,679 --> 00:10:46,240
+Hey, Mokku... I'm glad you saved me, but could we save flying for next time?
+
+106
+00:10:47,560 --> 00:10:52,260
+You're breaking your promise? Fine with me. Then you'll just end up as roast bird.
+
+107
+00:10:52,360 --> 00:10:54,840
+All right, I'll guide you!
+
+108
+00:10:54,940 --> 00:10:55,940
+You'd better.
+
+109
+00:10:56,880 --> 00:10:58,200
+Come on, let's hurry.
+
+110
+00:11:10,529 --> 00:11:11,960
+(crying)
+
+111
+00:11:28,660 --> 00:11:31,460
+(crying)
+
+112
+00:11:31,959 --> 00:11:35,160
+(crying)
+
+113
+00:11:37,949 --> 00:11:38,980
+Are we there yet?
+
+114
+00:11:39,180 --> 00:11:41,280
+Just beyond that forest.
+
+115
+00:11:51,940 --> 00:11:53,200
+This is terrible!
+
+116
+00:11:57,629 --> 00:11:58,980
+This is terrible! Terrible!
+
+117
+00:12:00,150 --> 00:12:01,480
+We have quite a problem on our hands, sir.
+
+118
+00:12:02,300 --> 00:12:04,400
+Quiet! What's all the racket?!
+
+119
+00:12:04,549 --> 00:12:07,220
+Well, a strange wooden kid is coming!
+
+120
+00:12:07,595 --> 00:12:08,595
+What?!
+
+121
+00:12:17,260 --> 00:12:18,260
+Look!
+
+122
+00:12:23,490 --> 00:12:24,600
+What are you here for?!
+
+123
+00:12:24,601 --> 00:12:25,680
+Who knows?
+
+124
+00:12:33,600 --> 00:12:39,440
+What?! You want to fly?! You want to fly in the sky?!
+
+125
+00:12:46,150 --> 00:12:50,520
+I am a Crow Tengu from deep in the mountains of Japan.
+
+126
+00:12:51,700 --> 00:12:59,700
+I patrol the world as king of the crows, but this is the first time I've ever heard nonsense like a wooden puppet wanting to fly!
+
+127
+00:13:00,040 --> 00:13:08,040
+I don't care if you're a god or whatever, it's only natural you repay me for saving this baby crow's life! Otherwise, I'll pluck out every last one of his feathers!
+
+128
+00:13:08,289 --> 00:13:10,260
+Ouch! Help me!
+
+129
+00:13:10,615 --> 00:13:14,200
+All right, all right, I get it. You have a point.
+
+130
+00:13:15,809 --> 00:13:18,220
+Hooray! I'm really gonna do it!
+
+131
+00:13:19,749 --> 00:13:21,300
+So, how do I take it?
+
+132
+00:13:21,775 --> 00:13:25,900
+W-Wait. Before that, there are three rules you must follow.
+
+133
+00:13:26,320 --> 00:13:29,780
+One: never cause trouble for anyone else.
+
+134
+00:13:30,549 --> 00:13:32,560
+Two: never tell a lie.
+
+135
+00:13:33,329 --> 00:13:36,980
+Three: never, ever go into town.
+
+136
+00:13:38,669 --> 00:13:41,360
+Now then, I will give you this medicine.
+
+137
+00:13:41,800 --> 00:13:42,800
+Medicine?
+
+138
+00:13:43,089 --> 00:13:47,380
+Indeed. Drink this medicine, and you will be able to fly!
+
+139
+00:13:49,100 --> 00:13:50,100
+(Zaku squawking)
+
+140
+00:13:53,420 --> 00:13:55,020
+(Zaku squawking)
+
+141
+00:14:10,809 --> 00:14:13,200
+Well, how does it feel to have wings?
+
+142
+00:14:13,280 --> 00:14:14,280
+Huh? Wings?
+
+143
+00:14:14,989 --> 00:14:16,480
+Huh? Are these wings?
+
+144
+00:14:16,629 --> 00:14:19,980
+Your body is made of wood, so they're wooden wings.
+
+145
+00:14:21,040 --> 00:14:23,920
+Doesn't matter to me. As long as I can fly!
+
+146
+00:14:34,035 --> 00:14:36,100
+I can't fly at all!
+
+147
+00:14:37,920 --> 00:14:41,600
+You can't fly right away. You have to practice.
+
+148
+00:14:43,770 --> 00:14:44,960
+Now, try to fly.
+
+149
+00:14:46,480 --> 00:14:50,800
+From this high up...? Now, spread your wings wide!
+
+150
+00:14:51,690 --> 00:14:52,690
+Aaaah!
+
+151
+00:14:53,909 --> 00:14:55,300
+Aaaah! He ate it! He ate it!
+
+152
+00:14:55,499 --> 00:14:59,781
+Aaaaaaaaaah!
+
+153
+00:15:00,500 --> 00:15:01,500
+Hmph.
+
+154
+00:15:14,919 --> 00:15:16,800
+What a clumsy fool.
+
+155
+00:15:21,390 --> 00:15:23,740
+Just give up and go home.
+
+156
+00:15:24,929 --> 00:15:27,080
+I won't give up! This time for sure!
+
+157
+00:15:28,340 --> 00:15:34,740
+Try just once more. After falling like that, you've probably dried out quite a bit and gotten lighter.
+
+158
+00:15:34,945 --> 00:15:39,780
+But if you can't fly this time, you give up and go home.
+
+159
+00:15:40,060 --> 00:15:42,720
+All right! I'll fly, you'll see!
+
+160
+00:15:46,229 --> 00:15:47,229
+That's it!
+
+161
+00:15:48,579 --> 00:15:50,840
+Once more.
+
+162
+00:16:02,749 --> 00:16:06,120
+I did it!
+
+163
+00:16:08,239 --> 00:16:11,180
+I can fly! I'm flying!
+
+164
+00:16:12,229 --> 00:16:17,140
+Mokku! I forgot to tell you, you can only fly while the medicine lasts!
+
+165
+00:16:17,200 --> 00:16:18,200
+All right!
+
+166
+00:16:22,560 --> 00:16:23,560
+Here goes!
+
+167
+00:16:25,880 --> 00:16:26,880
+Look!
+
+168
+00:16:42,489 --> 00:16:45,680
+All you can do is swim. You can't fly through the sky like me, can you?
+
+169
+00:16:46,660 --> 00:16:49,060
+Hey, kid! Let him go!
+
+170
+00:16:49,090 --> 00:16:50,980
+Didn't you promise the Crow King?
+
+171
+00:16:51,135 --> 00:16:52,960
+I told you not to be mean!
+
+172
+00:16:53,525 --> 00:16:56,300
+All right. I'll let you go.
+
+173
+00:16:57,999 --> 00:17:00,020
+Once I'm in the air, I'm home free!
+
+174
+00:17:08,509 --> 00:17:10,000
+Come on, run! Run!
+
+175
+00:17:10,420 --> 00:17:11,420
+Mokku!
+
+176
+00:17:11,779 --> 00:17:15,240
+Oh dear, the King will scold us. Don't blame me!
+
+177
+00:17:15,749 --> 00:17:18,740
+Mokku! I'm going back to the mountain!
+
+178
+00:17:24,339 --> 00:17:25,540
+It's Lina!
+
+179
+00:17:30,679 --> 00:17:35,200
+Lina's gonna be so surprised. Yoo-hoo! Lina!
+
+180
+00:17:37,640 --> 00:17:38,840
+Who is it? Who's there?
+
+181
+00:17:39,559 --> 00:17:41,960
+Up here! In the sky!
+
+182
+00:17:42,849 --> 00:17:45,740
+Mokku, you really can fly!
+
+183
+00:17:46,064 --> 00:17:50,000
+Of course. There's nothing I can't do!
+
+184
+00:17:50,404 --> 00:17:54,020
+Take me with you! I want to fly in the sky!
+
+185
+00:17:54,120 --> 00:17:56,400
+No way! I want to fly alone!
+
+186
+00:17:57,099 --> 00:17:59,240
+But you promised yesterday!
+
+187
+00:17:59,680 --> 00:18:01,340
+I don't remember that!
+
+188
+00:18:01,500 --> 00:18:02,660
+So there!
+
+189
+00:18:03,560 --> 00:18:04,560
+Hahaha!
+
+190
+00:18:04,720 --> 00:18:06,220
+Mokku! Come back!
+
+191
+00:18:06,889 --> 00:18:08,780
+What was that?!
+
+192
+00:18:21,869 --> 00:18:24,100
+Mokku! Give me back my flowers!
+
+193
+00:18:24,680 --> 00:18:26,720
+Here! Catch!
+
+194
+00:18:33,780 --> 00:18:34,780
+(Laughs)
+
+195
+00:18:36,789 --> 00:18:39,260
+Grandfather will definitely be surprised!
+
+196
+00:18:44,119 --> 00:18:48,660
+Breaking his promise like that... he must be taught a lesson!
+
+197
+00:19:02,860 --> 00:19:03,860
+(Crying)
+
+198
+00:19:12,139 --> 00:19:14,620
+I won't give up...
+
+199
+00:19:17,120 --> 00:19:18,120
+(Laughter)
+
+200
+00:19:18,589 --> 00:19:20,880
+How dare you break your promise!
+
+201
+00:19:21,360 --> 00:19:22,360
+(Crying)
+
+202
+00:19:29,459 --> 00:19:31,300
+Running won't do you any good!
+
+203
+00:19:32,860 --> 00:19:33,860
+(laughter)
+
+204
+00:19:42,879 --> 00:19:43,879
+(crying)
+
+205
+00:19:52,399 --> 00:19:53,399
+(crying)
+
+206
+00:19:53,469 --> 00:19:54,469
+Ah, Lina!
+
+207
+00:19:57,020 --> 00:19:58,020
+(laughter)
+
+208
+00:19:59,309 --> 00:20:02,440
+Mokku, do you understand why this happened?
+
+209
+00:20:03,159 --> 00:20:06,580
+This is all because of your wicked heart.
+
+210
+00:20:08,800 --> 00:20:16,800
+Poor thing... What happened to that girl, the village vanishing, beautiful nature turning so hideous... it's all because of your selfish heart.
+
+211
+00:20:17,095 --> 00:20:18,095
+Do you understand?
+
+212
+00:20:24,300 --> 00:20:25,300
+Brother!
+
+213
+00:20:29,919 --> 00:20:31,240
+(stomach rumbling)
+
+214
+00:20:35,929 --> 00:20:37,840
+Hang in there!
+
+215
+00:20:42,029 --> 00:20:43,720
+Lina! Come on, Lina!
+
+216
+00:20:45,199 --> 00:20:48,120
+Lina, you're all right now!
+
+217
+00:20:48,424 --> 00:20:51,740
+Mokku, I'm saved! Thank you!
+
+218
+00:20:53,089 --> 00:20:54,780
+I'm the one who should be sorry for being so mean.
+
+219
+00:20:55,899 --> 00:20:57,320
+I was able to fly.
+
+220
+00:20:58,559 --> 00:20:59,559
+Yes.
+
+221
+00:21:08,709 --> 00:21:10,020
+The medicine wore off.
+
+222
+00:21:10,124 --> 00:21:11,124
+I'm scared.
+
+223
+00:21:30,660 --> 00:21:32,580
+[Fast forward]
+
+224
+00:21:43,899 --> 00:21:45,460
+Mokku...
+
+225
+00:21:55,520 --> 00:21:56,520
+(camera shutter)
+
+226
+00:22:01,354 --> 00:22:02,560
+Mokku!
+
+227
+00:22:05,339 --> 00:22:08,260
+Lina, you're safe. But...
+
+228
+00:22:15,509 --> 00:22:20,620
+What happened to us? I don't know either. It feels like I was having a dream.
+
+229
+00:22:21,700 --> 00:22:22,700
+A dream?
+
+230
+00:22:24,349 --> 00:22:30,320
+Yes! We were both having a dream! Hahaha! That's just fine!
+
+231
+00:22:32,299 --> 00:22:36,420
+C-Crow Tengu Grandfather! Huh? What's wrong?
+
+232
+00:22:36,564 --> 00:22:38,940
+Look out behind you! Huh?
+
+233
+00:22:39,124 --> 00:22:43,020
+My, what a beautiful sky! Ha ha ha ha ha!
+
+234
+00:22:43,021 --> 00:22:48,140
+No one but you can see me. Well? Do you want to fly through the sky again?
+
+235
+00:22:49,299 --> 00:22:50,940
+I've had quite enough of that.
+
+236
+00:22:52,849 --> 00:22:59,000
+Good. You have two fine legs. Walk with both feet firmly on the ground.
+
+237
+00:22:59,224 --> 00:23:00,620
+Yeah, I understand.
+
+238
+00:23:00,749 --> 00:23:04,800
+Good, good. Now I can return home in peace.
+
+239
+00:23:09,009 --> 00:23:10,009
+Farewell.
+
+240
+00:23:14,305 --> 00:23:15,820
+Ha ha ha!
+
+241
+00:23:24,739 --> 00:23:27,640
+It's so beautiful...
+
+242
+00:23:33,989 --> 00:23:40,680
+One day, after hearing Old Man Afri speak of a mysterious spring on the volcano, Mokku sets off to explore.
+
+243
+00:23:41,249 --> 00:23:44,820
+They say that bathing in the spring's water will make anything grow huge.
+
+244
+00:23:45,660 --> 00:23:51,640
+However, Mokku, who thought soaking in the spring would turn him into a human, finds sprouts growing from his hands and feet, branching out uncontrollably.
+
+245
+00:23:53,159 --> 00:23:57,260
+Unable to move his arms or legs, Mokku is swallowed by a giant wave and washed away.
+
+246
+00:23:57,979 --> 00:24:00,280
+Don't miss next week's Kashi no Ki Mokku!
+
