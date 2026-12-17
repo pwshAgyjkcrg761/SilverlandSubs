@@ -571,12 +571,16 @@ Crow Tengu (next episode preview)
 Episode 27 (added an anime.ja srt for this one because Lina's lines are not getting picked up.)
 ------------
 
+XChecked Translation
+XSplit lines & cards
+
 Lina
 Peppo (baby crow)
 Crow Mountain
 Crow Tengu
 King of the Crows
 Old Man Alfri (next episode preview)
+mysterious spring
 
 00:01:49,551 educated guess. not exactly right either but close.
 00:02:02,410 "
@@ -590,3 +594,25 @@ Old Man Alfri (next episode preview)
 ------------
 Episode 28
 ------------
+
+XChecked Translation
+XSplit lines & cards
+XFix the song.
+
+*Song
+grown-up human (this episode uses "ningen no otona")
+
+Alfri
+Phantom Spring
+Bazura (next episode preview)
+Lucia (next episode preview)
+
+
+00:05:01,475 left blank. probably just excited cries.
+00:05:18,745 educated guess. should be close though.
+00:08:24,859 left blank. falling off cliff.
+
+------------
+Episode 29
+------------
+
