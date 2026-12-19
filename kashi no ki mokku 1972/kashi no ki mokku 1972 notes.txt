@@ -636,3 +636,23 @@ puppet master boss / puppet theater boss (dark green beard pirate look)
 Episode 30
 ------------
 
+XChecked Translation
+XSplit lines & cards
+
+Doro (guard dog?, next episode preview) 
+
+00:03:22,215 left blank. Kenken and Hanaguro caught in a trap.
+00:03:24,104 "
+00:03:27,839 "
+00:03:31,039 Pretty sure this is correct.
+00:11:09,201 Not sure about this one. Can't hear much of it.
+00:14:32,712 left blank.
+00:14:34,921 "
+00:18:36,135 Educated guess.
+00:21:29,897 left blank.
+00:22:04,919 "
+
+------------
+Episode 31
+------------
+
