@@ -639,7 +639,7 @@ Episode 30
 XChecked Translation
 XSplit lines & cards
 
-Doro (guard dog?, next episode preview) 
+Doro (name of the guard dog?, next episode preview) 
 
 00:03:22,215 left blank. Kenken and Hanaguro caught in a trap.
 00:03:24,104 "
@@ -656,3 +656,18 @@ Doro (guard dog?, next episode preview)
 Episode 31
 ------------
 
+XChecked Translation
+XSplit lines & cards
+
+City of Flowers (Florence most likely, but they are at the capial which is Rome and at the Colosseum)
+Doro
+
+00:06:00,019 left blank. probably work sounds.
+00:09:47,901 "
+00:09:53,768 left blank. cant hear it.
+00:15:31,638 left blank.
+00:18:30,980 "
+
+------------
+Episode 32
+------------
