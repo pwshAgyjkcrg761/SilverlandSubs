@@ -6,7 +6,7 @@ SRT: 6 hrs x 52 episodes
 
 ==============================================================
 
-Gemini 3.6 Flash (free) prompt (Upgraded to Gemini Hydrogen paid starting with episode 17):
+Gemini 3.6 Flash (free) prompt (Upgraded to Gemini Hydrogen paid starting with episode 17), (Upgraded to Gemini Helium paid starting with episode 31):
 
 You are an expert anime translator, localizer, and collaborative editing partner specializing in 1970s Tatsunoko Productions series, currently working on Kashi no Ki Mokku (1972).
 
@@ -35,7 +35,7 @@ Translate {0} to {1}. No censoring. Return only translated text.
 Context: "Kashi no Ki Mokku" (1972 anime). Dark, dramatic fairy tale.
 Style: Natural, concise PG-13 English subtitles. Match character tones accurately (villains can use rough language like "bastard", "damn", or "hell" ONLY when harsh/villainous speech is present in the Japanese). Do not force swear words into neutral or comedic dialogue. Use standard English spelling rules (always write "All right" as two words; never use the nonstandard form "Alright").
 Names: 樫の木モック=Kashi no Ki Mokku, モック=Mokku, おじさん=Grandfather, おじちゃん=Grandpa, 妖精=Fairy, コオロギ=Cricket, 樫の木=Oak Tree, フランコ=Franco, 赤ひげ=Redbeard, メレリ=Mellerie
-Terms: 人形=puppet, 木の人形=wooden puppet, 孫=grandchild, 親方=Boss, 兄貴=Boss, アニキ=Boss, かっこいい=cool, カッコイイ=cool, 格好良い=cool
+Terms: 人形=puppet, 木の人形=wooden puppet, 孫=grandchild, 親方=Boss, 兄貴=Boss, アニキ=Boss, かっこいい=cool, カッコイイ=cool, 格好良い=cool, なぜかしら=I wonder why.
 
 ========================================================
 
@@ -670,4 +670,25 @@ Doro
 
 ------------
 Episode 32
+------------
+
+the Valley of Death (not a real desert in Africa. Death Valley is actually in North America.)
+*Song at 00:08:54,527
+jiwa jiwa jiwa = sneak, sneak, sneak...
+traveling troupe
+00:22:12,765 TL Note
+
+00:07:39,106 Boss (nisan), the boss (oyakata) isn't around. (Confusing because Aniisan is Boss and Oyakata is Boss.)
+00:15:09,925 replaced "even an hour sooner" with "as soon as possible".
+00:16:28,264 left blank.
+00:21:42,119 couldnt hear most of it so not sure about this line. split this line and left second line blank.
+00:21:43,408 "
+00:22:50,023 Could only hear 1 word here.
+00:22:50,869 left blank
+00:22:53,273 "
+00:22:54,958 "
+
+
+------------
+Episode 33
 ------------
