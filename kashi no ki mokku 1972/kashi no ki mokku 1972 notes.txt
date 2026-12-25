@@ -659,7 +659,7 @@ Episode 31
 XChecked Translation
 XSplit lines & cards
 
-City of Flowers (Florence most likely, but they are at the capial which is Rome and at the Colosseum)
+City of Flowers (Florence most likely, but they are at the capital which is Rome and at the Colosseum)
 Doro
 
 00:06:00,019 left blank. probably work sounds.
@@ -750,4 +750,19 @@ Dairosian
 
 ------------
 Episode 36
+------------
+
+City of Death
+terrifying sorcerer (mahoutsukai)
+Great Demon King Dragon
+Gero
+Princess Reirei
+Lord Benranshi, Lord Sankuruken (names from a magic spell)
+Leony
+Castle Capital
+
+00:04:56,542 educated guess. too much scraping sound to hear.
+
+------------
+Episode 37
 ------------
